@@ -1,6 +1,11 @@
 # User 
 This is page is all about creating a user
 
+Character length for the following fields:
+- displayName: 1-255 characters 
+- username: 3 characters or more 
+- password: 5 characters or more
+
 ## Creating a superuser
 Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
 ```
