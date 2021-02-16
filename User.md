@@ -20,6 +20,7 @@ Visit the following URL in the browser
 http://127.0.0.1:8000/service/author/create/
 ```
 
+
 ### Postman 
 1. Change request method to **POST**
 2. Enter the following URL 
@@ -38,6 +39,7 @@ http://127.0.0.1:8000/service/author/create/
     "github": ""
 }
 ```
+
 
 ## Verifying data with Django admin page
 1. Create a **superuser**
