@@ -1,0 +1,31 @@
+# User 
+This is page is all about creating a user
+
+## Creating a superuser
+Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
+```
+python manage.py createsuperuser
+```
+
+
+## Creating a user
+### Browser 
+Visit the following URL in the browser 
+```
+http://127.0.0.1:8000/service/author/create/
+```
+
+### Postman 
+1. Change request method to **POST**
+2. Enter the following URL 
+```
+http://127.0.0.1:8000/service/author/create/
+```
+3. In **Body**, insert **username** and **password**
+
+
+## Verifying data with Django admin page
+1. Create a **superuser**
+2. Log in 
+3. Data should appear 
+
