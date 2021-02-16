@@ -22,7 +22,17 @@ http://127.0.0.1:8000/service/author/create/
 http://127.0.0.1:8000/service/author/create/
 ```
 3. In **Body**, insert **username** and **password**
-
+4. In current version of create user, the respond data should look like the following 
+```
+{
+    "type":"author",
+    "id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+    "host":"",
+    "displayName":"",
+    "url":"",
+    "github": ""
+}
+```
 
 ## Verifying data with Django admin page
 1. Create a **superuser**
