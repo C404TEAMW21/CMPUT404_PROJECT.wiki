@@ -42,5 +42,7 @@ http://127.0.0.1:8000/service/author/create/
 ## Verifying data with Django admin page
 1. Create a **superuser**
 2. Log in 
-3. Data should appear 
+3. Data should appear in the dashboard 
+4. Click on **Authors** to view all created author(s)
+
 
