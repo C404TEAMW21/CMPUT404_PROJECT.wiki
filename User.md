@@ -6,6 +6,14 @@ Character length for the following fields:
 - username: 3 characters or more 
 - password: 5 characters or more
 
+## Available endpoints:
+
+**sing up    (POST)**: `http://127.0.0.1:8000/service/author/create/`
+
+**sign in    (POST)**: `http://127.0.0.1:8000/service/author/auth/`
+
+**get author (GET)**: `http://127.0.0.1:8000/service/author/{id}/`
+
 ## Creating a superuser
 Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
 ```
