@@ -31,12 +31,48 @@ http://127.0.0.1:8000/service/author/create/
 4. In current version of create user, the respond data should look like the following 
 ```
 {
-    "type":"author",
-    "id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-    "host":"",
-    "displayName":"",
-    "url":"",
-    "github": ""
+    "username":"abc",
+}
+```
+
+## Logging in as an Author 
+### Postman 
+1. Change request method to **POST**
+2. Enter the following URL 
+```
+http://127.0.0.1:8000/service/author/auth/
+```
+3. In **Body**, insert **username** and **password**
+4. In current version of create user, the respond data should look like the following 
+```
+{
+    "token":"dsfjosjfjsdlfnksanfk-noawenfon",
+}
+```
+
+## Get Author's profile 
+### Postman 
+1. Change request method to **GET**
+2. Login to admin page to grab a user id for testing 
+   
+   **Note:**
+   - You may follow singing up an author instruction if there is no author available in the database
+   - You may follow creating a superuser instruction if you do not have admin access 
+3. Enter the following URL and replace `{replace_me}` with author ID
+```
+http://127.0.0.1:8000/service/author/{replace_me}/
+```
+4. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
+5. In current version of create user, the respond data should look like the following 
+```
+{
+        "username": "testing12",
+        "type": "UserType.author",
+        "id": "xxxxxxxxxxx",
+        "host": "",
+        "displayName": "",
+        "url": "",
+        "github": ""
 }
 ```
 
