@@ -14,6 +14,8 @@ Character length for the following fields:
 
 **get author (GET)**: `http://127.0.0.1:8000/service/author/{id}/`
 
+**update author (PUT)**: `http://127.0.0.1:8000/service/author/{id}/`
+
 ## Creating a superuser
 Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
 ```
@@ -58,7 +60,7 @@ http://127.0.0.1:8000/service/author/auth/
 }
 ```
 
-## Get Author's profile 
+## Getting Author's profile 
 ### Postman 
 1. Change request method to **GET**
 2. Login to admin page to grab a user id for testing 
@@ -71,7 +73,7 @@ http://127.0.0.1:8000/service/author/auth/
 http://127.0.0.1:8000/service/author/{replace_me}/
 ```
 4. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
-5. In current version of create user, the respond data should look like the following 
+5. In current version of create author, the respond data should look like the following 
 ```
 {
         "username": "testing12",
@@ -83,7 +85,31 @@ http://127.0.0.1:8000/service/author/{replace_me}/
         "github": ""
 }
 ```
-
+## Updating Author's profile
+### Postman 
+1. Change request method to **PUT**
+2. Login to admin page to grab a user id for testing 
+   **Note:**
+   - You may follow singing up an author instruction if there is no author available in the database
+   - You may follow creating a superuser instruction if you do not have admin access 
+3. Enter the following URL and replace `{replace_me}` with author ID
+```
+http://127.0.0.1:8000/service/author/{replace_me}/
+```
+4. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
+5. In **Body**, you can either update **displayName** or **github**
+6. In current version of update author profile, the respond data should look like the following 
+```
+{
+        "username": "testing12",
+        "type": "UserType.author",
+        "id": "xxxxxxxxxxx",
+        "host": "",
+        "displayName": "new display name",
+        "url": "",
+        "github": "new GitHub account url"
+}
+```
 
 ## Verifying data with Django admin page
 1. Create a **superuser**
