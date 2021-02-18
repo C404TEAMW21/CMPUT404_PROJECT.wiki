@@ -10,7 +10,9 @@ Character length for the following fields:
 
 **sing up    (POST)**: `http://127.0.0.1:8000/service/author/create/`
 
-**sign in    (POST)**: `http://127.0.0.1:8000/service/author/auth/`
+**get authenticated author  (GET)**: `http://127.0.0.1:8000/service/author/auth/`
+
+**update author (PUT)**: `http://127.0.0.1:8000/service/author/{id}/`
 
 **get author (GET)**: `http://127.0.0.1:8000/service/author/{id}/`
 
@@ -60,7 +62,22 @@ http://127.0.0.1:8000/service/author/auth/
 }
 ```
 
-## Getting Author's profile 
+## Logging in as an Author 
+### Postman 
+1. Change request method to **POST**
+2. Enter the following URL 
+```
+http://127.0.0.1:8000/service/author/auth/
+```
+3. In **Body**, insert **username** and **password**
+4. In current version of create user, the respond data should look like the following 
+```
+{
+    "token":"dsfjosjfjsdlfnksanfk-noawenfon",
+}
+```
+
+## Getting logged in Author's profile 
 ### Postman 
 1. Change request method to **GET**
 2. Login to admin page to grab a user id for testing 
@@ -68,12 +85,11 @@ http://127.0.0.1:8000/service/author/auth/
    **Note:**
    - You may follow singing up an author instruction if there is no author available in the database
    - You may follow creating a superuser instruction if you do not have admin access 
-3. Enter the following URL and replace `{replace_me}` with author ID
 ```
-http://127.0.0.1:8000/service/author/{replace_me}/
+http://127.0.0.1:8000/service/author/me/
 ```
-4. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
-5. In current version of create author, the respond data should look like the following 
+3. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
+4. In current version of create author, the respond data should look like the following 
 ```
 {
         "username": "testing12",
@@ -85,6 +101,7 @@ http://127.0.0.1:8000/service/author/{replace_me}/
         "github": ""
 }
 ```
+
 ## Updating Author's profile
 ### Postman 
 1. Change request method to **PUT**
