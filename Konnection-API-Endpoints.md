@@ -9,7 +9,7 @@ Last Updated: Feb 17 2021
   - POST: create a new post
 * Notes:
   - Currently no pagination is implemented
-  - You can only get 
+  - You can only get your own posts or another user's public posts
 
 ### /service/author/{AUTHOR_ID}/posts/{POST_ID}
 * Methods:
