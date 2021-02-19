@@ -1,6 +1,6 @@
 # Konnection API Endpoints
 
-Last Updated: Feb 17 2021
+Last Updated: Feb 19, 2021
 
 ## Post
 ### `/service/author/{AUTHOR_ID}/posts/`
@@ -20,14 +20,14 @@ Last Updated: Feb 17 2021
 ### Current accepted payload:
 ```
 {
-  "title": "Title",
-  "source": "http://example.com/source",
-  "origin": "http://example.com/origin",
-  "description": "A brief description",
-  "contentType": "text/html",
-  "content": "<h1>hello</h1>",
-  "visibility": "PUBLIC",
-  "unlisted": False
+  "title": "Title",                         # max 100 chars
+  "source": "http://example.com/source",    # type: url
+  "origin": "http://example.com/origin",    # type: url
+  "description": "A brief description",     # max 250 chars
+  "contentType": "text/html",               # max 18 chars
+  "content": "<h1>hello</h1>",              # upper limit of 1GB
+  "visibility": "PUBLIC",                   # default: PUBLIC
+  "unlisted": False                         # default: False
 }
 ```
 ### Current returned payload:
