@@ -1,9 +1,64 @@
 Last Updated: Feb 19, 2021
 
 ## Index
+- [User](#User)
 - [Post](#Post)
 - [Followers](#Followers)
 - [Inbox](#Inbox)
+
+## User
+### `://service/author/create/`
+* Methods: 
+  - POST: Create a new user
+    - Accepted payload:
+      `{ "username":"abc", "password":"password" }`
+    - Returned payload:
+      `{"username":"abc",}`
+
+### `://service/author/auth/`
+* Methods: 
+  - POST: Log in and get login token
+     - Accepted payload:
+       `{ "username":"abc", "password":"password" }`
+     - Returned payload:
+       `{ "token":"dsfjosjfjsdlfnksanfk-noawenfon",}`
+
+### `://service/author/me/`
+* Methods: 
+  - GET: Get current user profile
+    - Accepted Header:
+       `"Authorization: Token <ACCESS_TOKEN>"`
+    - Returned payload:
+       ```
+       {
+         "username": "testing12",
+         "type": "UserType.author",
+         "id": "xxxxxxxxxxx",
+         "host": "",
+         "displayName": "",
+         "URL": "",
+         "github": ""
+       }
+       ```
+
+### `://service/author/{AUTHOR_ID}/`
+* Methods:
+  - PUT: Update author profile
+    - Accepted Header:
+       `"Authorization: Token <ACCESS_TOKEN>"`
+    - Returned payload:
+       ```
+       {
+         "username": "testing12",
+         "type": "UserType.author",
+         "id": "xxxxxxxxxxx",
+         "host": "",
+         "displayName": "new display name",
+         "URL": "",
+         "github": "new GitHub account URL"
+       }
+       ```
+
 
 ## Post
 ### `://service/author/{AUTHOR_ID}/posts/`
