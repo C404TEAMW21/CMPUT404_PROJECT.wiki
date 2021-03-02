@@ -2,6 +2,8 @@
 
 Last Updated: Feb 19, 2021
 
+[Post](##Post)
+
 ## Post
 ### `/service/author/{AUTHOR_ID}/posts/`
 * Methods: 
@@ -60,5 +62,32 @@ Last Updated: Feb 19, 2021
   - contentType: text/markdown, text/plain, text/html, application/base64, image/png;base64, image/jpeg;base64
   - visibility: PUBLIC, FRIENDS
 
+## Followers
+### `/service/author/{AUTHOR_ID}/followers`
+* Methods:
+  - GET: get a list of authors who are their followers
+### `/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}`
+* Methods;
+  - DELETE: remove a follower
+  - PUT: Add a follower (must be authenticated)
+  - GET check if follower
 
+### Current returned payload:
+```
+{
+    "type": "followers",
+    "items": [
+        {
+            "username": "abc123",
+            "type": "Author",
+            "id": "63248785-c0b0-4e54-b2e9-4477ewfhiwefniwuen",
+            "host": "http://127.0.0.1:8000",
+            "displayName": "",
+            "url": "",
+            "github": ""
+        },
+        ...
+    ]
+}
+```
 
