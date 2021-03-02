@@ -1,4 +1,14 @@
 # Followers
+Available endpoints:
+
+Follower list (GET): http://127.0.0.1:8000/service/author/{replace_me_author_id}/followers
+
+Check if B follow A (GET): http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}
+
+B follow A (PUT): http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}
+
+B unfollow A (DELETE): http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}
+
 
 ## Getting Author's followers list
 ### Endpoint (GET): `/service/author/{replace_me}/followers`
