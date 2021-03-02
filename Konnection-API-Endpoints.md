@@ -3,7 +3,7 @@ Last Updated: Feb 19, 2021
 ## Index
 - [Post](#Post)
 - [Followers](#Followers)
-- 
+- [Inbox[(#Inbox)
 
 ## Post
 ### `://service/author/{AUTHOR_ID}/posts/`
