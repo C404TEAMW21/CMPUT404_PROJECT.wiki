@@ -16,7 +16,7 @@
 
 `http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}`
 
-⚠️ **Requirement**: 
+⚠️ **Requirements**: 
 
 To access to these endpoints, the user has to be logged in (a.k.a with token provided) and approved by admin.
 
