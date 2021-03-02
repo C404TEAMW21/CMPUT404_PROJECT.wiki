@@ -2,7 +2,7 @@
 
 Last Updated: Feb 19, 2021
 
-[Post](##Post)
+[Post](#Post)
 
 ## Post
 ### `/service/author/{AUTHOR_ID}/posts/`
