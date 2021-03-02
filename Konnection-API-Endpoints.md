@@ -4,7 +4,7 @@ Last Updated: Feb 19, 2021
 
 ## Index
 - [Post](#Post)
-- [Follower](#Follower)
+- [Followers](#Followers)
 
 ## Post
 ### `/service/author/{AUTHOR_ID}/posts/`
