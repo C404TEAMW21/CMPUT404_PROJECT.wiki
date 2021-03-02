@@ -1,13 +1,12 @@
-# Konnection API Endpoints
-
 Last Updated: Feb 19, 2021
 
 ## Index
 - [Post](#Post)
 - [Followers](#Followers)
+- 
 
 ## Post
-### `/service/author/{AUTHOR_ID}/posts/`
+### `://service/author/{AUTHOR_ID}/posts/`
 * Methods: 
   - GET: get a list of posts made by the author (paginated)
   - POST: create a new post
@@ -15,7 +14,7 @@ Last Updated: Feb 19, 2021
   - Currently no pagination is implemented
   - You can only get your own posts or another user's public posts
 
-### `/service/author/{AUTHOR_ID}/posts/{POST_ID}`
+### `://service/author/{AUTHOR_ID}/posts/{POST_ID}`
 * Methods:
   - GET: get the public post
   - POST: update the post
@@ -65,10 +64,10 @@ Last Updated: Feb 19, 2021
   - visibility: PUBLIC, FRIENDS
 
 ## Followers
-### `/service/author/{AUTHOR_ID}/followers`
+### `://service/author/{AUTHOR_ID}/followers`
 * Methods:
   - GET: get a list of authors who are their followers
-### `/service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}`
+### `://service/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}`
 * Methods;
   - DELETE: remove a follower
   - PUT: Add a follower (must be authenticated)
@@ -93,3 +92,43 @@ Last Updated: Feb 19, 2021
 }
 ```
 
+## Inbox
+### `://service/author/{AUTHOR_ID}/inbox`
+
+### Methods:
+* GET: get a list of posts sent to {AUTHOR_ID}, only if you are authenticated as that Author
+* POST: send a post (type: Post, Follow, Like) to the Author
+* DELETE: empties the Inbox
+
+#### GET
+No payload required but has to be authenticated.
+#### POST
+##### Posts
+* Can send public Posts and whatever Posts I can see to my friends
+* Sent Posts cannot be modified even if the original Post is modified
+
+Payload:
+```
+{
+  "type": "post",
+  "id": POST_ID    # must be valid UUID
+}
+``` 
+
+##### Follows (not yet implemented)
+Payload:
+```
+{
+  "type": "follow",
+}
+```
+
+##### Likes (not yet implemented)
+Payload:
+```
+{
+  "type": "like",
+}
+``` 
+#### DELETE
+No payload required but has to be authenticated.
