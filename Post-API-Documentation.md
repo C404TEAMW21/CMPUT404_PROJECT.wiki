@@ -28,17 +28,7 @@ The following is a sample response from the endpoint:
 ```
 
 
-### Accepted Payload
-| Payload | Required / optional | Description | Type | More |
-|:---:|---|---|---|---|
-| title | Required | Post Title | Chars (max 100) | 
-| source | optional | Post source URL | URL |
-| origin | optional | Post origin URL | URL |
-| description | optional | Description of the post | Chars (max 250) |
-| contentType | optional | Content type of the post | Chars (max 18) | **Accepted Type**:  text/markdown, text/plain, text/html, application/base64, image/png;base64, image/jpeg;base64|
-| content | optional | Content of the post | JSON (max of 1GB) |
-| visibility | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC **Available types**: PUBLIC, FRIENDS|
-| unlisted | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC|
+
 
 ## 2. Creating a new post
 ### Endpoints
