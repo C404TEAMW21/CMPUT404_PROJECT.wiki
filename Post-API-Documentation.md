@@ -39,3 +39,5 @@ The following is a sample response from the endpoint:
 | content | optional | Content of the post | JSON (max of 1GB) |
 | visibility | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC **Available types**: PUBLIC, FRIENDS|
 | unlisted | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC|
+
+## 2. Creating a new post
