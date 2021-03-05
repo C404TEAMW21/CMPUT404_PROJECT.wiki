@@ -1,6 +1,6 @@
 Details the deployment strategy, workflow and manual deployment process.
 ## Deployment Strategy
-To alleviate the task of manual deploying both of the frontend and backend of our application, we have decided to automate the process by making a releasing cut every thing when a pull request is being merged into the **main** branch. Since both frontend and backend are being deployed to Heroku with free account, the application will put into sleep after every 30mins. Hence, the connection might be slow if the server is not being active for awhile. 
+To alleviate the task of manually deploying both of our application's frontend and backend, we have decided to automate the process by making a releasing cut everything when a pull request is being merged into the **main** branch. Since both frontend and backend are being deployed to Heroku with a free account, the application will put into sleep after every 30mins. Hence, the connection might be slow if the server is not being active for a while. 
 
 - **Frontend host URL (Client)**: [https://konnection-client.herokuapp.com/login](https://konnection-client.herokuapp.com/login)
 
