@@ -9,7 +9,7 @@ Character length for the following fields:
 
 
 
-## [Creating a superuser]
+## Creating a superuser
 Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
 ```
 python manage.py createsuperuser
@@ -18,7 +18,7 @@ python manage.py createsuperuser
 
 
 
-## 2.Getting an Author Profile
+## 1.Getting an Author Profile
 
 ### Endpoints
 **Get**: `/service/author/{id}/`
@@ -50,7 +50,7 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## [Getting Logged In Author Profile]
+## 2.Getting Logged In Author Profile
 
 ### Endpoints
 **GET**: `/service/author/auth/`
