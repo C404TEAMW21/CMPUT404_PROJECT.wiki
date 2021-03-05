@@ -28,8 +28,36 @@ Getting a list of posted that belongs to the author_id. This is also a **paginat
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
-{
-}
+[
+    {
+        "type": "post",
+        "title": "First",
+        "id": "http://127.0.0.1:8000/author/58e438c5-6ba5-4aac-a044-e94dafc8d686/posts/1ee45be0-6bc8-4020-adee-223800fa825b/",
+        "source": "",
+        "origin": "",
+        "description": "",
+        "contentType": "text/markdown",
+        "content": null,
+        "author": {
+            "username": "follower2",
+            "type": "author",
+            "id": "58e438c5-6ba5-4aac-a044-e94dafc8d686",
+            "host": "http://127.0.0.1:8000",
+            "displayName": "",
+            "url": "",
+            "github": ""
+        },
+        "count": 0,
+        "size": 0,
+        "published": "2021-03-04T21:30:10.724994Z",
+        "visibility": "PUBLIC",
+        "unlisted": false,
+        "categories": []
+    },
+    {
+        ...
+    }
+]
 ```
 
 
@@ -131,6 +159,29 @@ Getting a specific post that belongs to the author_id by leveraging the post_id.
 The following is a sample response from the endpoint:
 ```
 {
+    "type": "post",
+    "title": "First",
+    "id": "http://127.0.0.1:8000/author/58e438c5-6ba5-4aac-a044-e94dafc8d686/posts/bea721ab-1fd0-4885-96ef-04c6c8412d85/",
+    "source": "",
+    "origin": "",
+    "description": "",
+    "contentType": "text/markdown",
+    "content": null,
+    "author": {
+        "username": "follower2",
+        "type": "author",
+        "id": "58e438c5-6ba5-4aac-a044-e94dafc8d686",
+        "host": "http://127.0.0.1:8000",
+        "displayName": "",
+        "url": "",
+        "github": ""
+    },
+    "count": 0,
+    "size": 0,
+    "published": "2021-03-05T04:05:38.197468Z",
+    "visibility": "PUBLIC",
+    "unlisted": false,
+    "categories": []
 }
 ```
 
@@ -182,27 +233,29 @@ Author can update a specific post.
 The following is a sample response from the endpoint:
 ```
 {
-  "type": "post",
-  "title": "New Title",
-  "id": "http://127.0.0.1:8000/author/ce350c18-4c0e-447b-b829-27685a6c37b9/posts/9fdf860d-7f23-4c34-857e-11af1ad9e20c/",
-  "source": "",
-  "origin": "",
-  "description": "here is the description",
-  "contentType": "text/markdown",
-  "content": null,
-  "author": {
-    "type": "UserType.superuser",
-    "id": "http://127.0.0.1:8000/author/ce350c18-4c0e-447b-b829-27685a6c37b9",
-    "host": "http://127.0.0.1:8000",
-    "displayName": "",
-    "URL": "",
-    "github": ""
-  },
-  "count": 0,
-  "size": 0,
-  "published": "2021-02-18T07:21:52.915800Z",
-  "visibility": "PUBLIC",
-  "unlisted": false
+    "type": "post",
+    "title": "Second",
+    "id": "http://127.0.0.1:8000/author/58e438c5-6ba5-4aac-a044-e94dafc8d686/posts/a6971b8e-dffe-411b-8e3a-9edc4ad27ced/",
+    "source": "",
+    "origin": "",
+    "description": "",
+    "contentType": "text/markdown",
+    "content": null,
+    "author": {
+        "username": "follower2",
+        "type": "author",
+        "id": "58e438c5-6ba5-4aac-a044-e94dafc8d686",
+        "host": "http://127.0.0.1:8000",
+        "displayName": "",
+        "url": "",
+        "github": ""
+    },
+    "count": 0,
+    "size": 0,
+    "published": "2021-03-05T04:51:24.454584Z",
+    "visibility": "PUBLIC",
+    "unlisted": false,
+    "categories": []
 }
 ```
 
@@ -228,8 +281,4 @@ Author can remove a post that belongs to them.
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
 
 ### Sample Response
-The following is a sample response from the endpoint:
-```
-{
-}
-```
+No Response. Upon success returns 204 No Content
