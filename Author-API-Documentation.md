@@ -1,12 +1,4 @@
 API used to manage all aspects of user/author identity on Konnection. It offers endpoints so users can sign up, log in, update profile and retrieve profile.
-# User 
-This is page is all about creating a user
-
-Character length for the following fields:
-- displayName: 1-255 characters 
-- username: 3 characters or more 
-- password: 5 characters or more
-
 
 
 ## Creating a superuser
@@ -26,7 +18,8 @@ python manage.py createsuperuser
 Getting an author's profile 
 
 ### Endpoint Requirements
-1. Provide Token in the header for authentication purpose. 
+1. Provide Token in the header for authentication purpose
+2. Logged in user must be approved by admin
 
 ### Request Header
 | Request Header | Required / optional | Description | Type |
@@ -59,7 +52,7 @@ Getting the profile of the logged in author.
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose. 
-
+2. Logged in user must be approved by admin
 
 ### Request Header
 | Request Header | Required / optional | Description | Type |
@@ -86,12 +79,12 @@ The following is a sample response from the endpoint:
 ## 3.Creating an author
 
 ### Endpoints
-**POST**: `/service/author/{id}/`
+**POST**: `/service/author/create/`
 
 Create a author account.
 
 ### Endpoint Requirements
-None
+1. Logged in user must be approved by admin
 
 ### Request Body
 | Request body | Required / optional | Description | Type |
@@ -114,7 +107,7 @@ To authenticate/login an author. The endpoint will return a token belongs to tha
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose. 
-
+2. Logged in user must be approved by admin
 
 ### Request Header
 | Request Header | Required / optional | Description | Type |
@@ -143,6 +136,8 @@ Author to update their profile
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose. 
+2. Logged in user must be approved by admin
+
 
 ### Request Header
 | Request Header | Required / optional | Description | Type |
