@@ -3,10 +3,11 @@ Welcome to the **Konnection** API Documentation home page! Listed below are quic
 ## Author API
 API endpoints used to handle authors and authors' profile on the Konnection site.
 
-* [[Create an account | users API Documentation#Creating a user]] : **`POST`**`/service/author/create/` <br>
-* [[Authenticated an author | users API Documentation#Log in user]] : **`POST`**`/service/author/auth/`<br>
-* [[Update author profile | users API Documentation#Log out user]] : **`POST`**`/service/author/{id}/`<br>
-* [[Update author profile | users API Documentation#Log out user]] : **`POST`**`/service/author/{id}/`<br>
+* [[Create an account | users API Documentation#Creating a user]] **(POST)**:`/service/author/create/` <br>
+* [[Authenticated an author | users API Documentation#Log in user]] **(POST)**: `/service/author/auth/`<br>
+* [[Get logged in author profile | users API Documentation#Log out user]] **(GET)**: `/service/author/auth/`<br>
+* [[Update logged in author profile | users API Documentation#Log out user]] **(POST)**: `/service/author/{id}/`<br>
+* [[Get an author profile | users API Documentation#Log out user]] **(GET)**: `/service/author/{id}/`<br>
 
 sing up (POST): http://127.0.0.1:8000/service/author/create/
 
