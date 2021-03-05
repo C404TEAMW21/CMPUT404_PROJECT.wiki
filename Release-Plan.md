@@ -4,7 +4,7 @@
 | ---|---|
 |Amy Xiang|Frontend|
 |Monica Bui|Full stack|
-|Hilan Xu|Backend|
+|Hailan Xu|Backend|
 |Ian Seng|Backend|
 |Kean Weng Yup|Backend|
 
