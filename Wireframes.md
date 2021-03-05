@@ -1,6 +1,16 @@
 
 **Figma Link**: [Konnections Wireframes](https://www.figma.com/file/I9c3FvF6hR8DeKXtUZJAAA/Konnections_Wireframes)
 
+## Authentication 
+### Sign Up
+![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/Signup.png)
+### Log in 
+![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/Login.png)
+
+## Profile 
+### Profile Page
+![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/AnotherUserProfile.png)
+
 ## Post
 ### Create Post
 ![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/CreatePost.png)
@@ -17,12 +27,3 @@
 ### Follower List
 ![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/Following.png)
 
-## Authentication 
-### Sign Up
-![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/Signup.png)
-### Log in 
-![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/Login.png)
-
-## Profile 
-### Profile Page
-![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/AnotherUserProfile.png)
