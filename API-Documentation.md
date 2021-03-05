@@ -31,3 +31,5 @@ API endpoints used to handle followers on the Konnection site.
 2. [[Send a post | Inbox API Documentation#2-send-a-post]] **(POST)**: `/service/author/{author_id}/inbox`<br>
 3. [[Empties the Inbox | Inbox API Documentation#3-empties-the-inbox]] **(DELETE)**: `/service/author/{author_id}/inbox`<br>
 
+## Share API 
+1. [[Share a Post to your friends | Share API Documentation#1sharing-a-post-to-your-friends.]] **(POST)**: `/service/author/{id}/posts/{post_id}/share/`<br>
