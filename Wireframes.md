@@ -11,6 +11,12 @@
 ### Profile Page
 ![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/AnotherUserProfile.png)
 
+## Feeds 
+### Public Feeds
+![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/PublicFeed.png)
+### My Feeds
+![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/MyFeed.png)
+
 ## Post
 ### Create Post
 ![](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/wireframes/konnection-wireframes/CreatePost.png)
