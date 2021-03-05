@@ -20,6 +20,14 @@ Getting a list of posted that belongs to the author_id. This is also a **paginat
 **Sample header**
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
 
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+}
+```
+
+
 ### Accepted Payload
 | Payload | Required / optional | Description | Type | More |
 |:---:|---|---|---|---|
@@ -31,19 +39,3 @@ Getting a list of posted that belongs to the author_id. This is also a **paginat
 | content | optional | Content of the post | JSON (max of 1GB) |
 | visibility | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC **Available types**: PUBLIC, FRIENDS|
 | unlisted | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC|
-
-
-### Sample Response
-The following is a sample response from the endpoint:
-```
-{
-    "type": "follower",
-    "items": [
-        {
-            "status": true,
-            "author": "author A uuid",
-            "follower": "author B uuid"
-        }
-    ]
-}
-```
