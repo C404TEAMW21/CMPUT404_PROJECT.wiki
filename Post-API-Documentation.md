@@ -106,12 +106,9 @@ The following is a sample response from the endpoint:
 
 
 ### Endpoints
-**GET**: `/service/author/{author_id}/posts/`
+**GET**: `/service/author/{author_id}/posts/{post_id}`
 
-Getting a list of posted that belongs to the author_id. This is also a **paginated** endpoint.  
-
-⚠️**Note**:
- - Currently no pagination is implemented
+Getting a specific posted that belongs to the author_id by leveraging the post_id.   
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose
