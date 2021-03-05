@@ -1,4 +1,4 @@
-## 1. Getting a list of posts made by logged in author
+## 1. Getting a list of posts an author
 
 ### Endpoints
 **GET**: `/service/author/{author_id}/posts/`
@@ -102,7 +102,7 @@ The following is a sample response from the endpoint:
 ```
 
 
-## 3. Getting the public post of an author
+## 3. Getting a specific public post of an author
 
 
 ### Endpoints
