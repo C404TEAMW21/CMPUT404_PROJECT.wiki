@@ -3,6 +3,7 @@ Welcome to the **Konnection** API Documentation home page! Listed below are quic
 ## Author API
 API endpoints used to handle authors and authors' profile on the Konnection site.
 
+**⚠️Note:** Please reference to this instruction page for creating a **superuser**[[Get an author profile | Author API Documentation#Creating a superuser]]
 * [[Get an author profile | Author API Documentation#Log out user]] **(GET)**: `/service/author/{id}/`<br>
 * [[Get logged in author profile | users API Documentation#Log out user]] **(GET)**: `/service/author/auth/`<br>
 * [[Create an account | users API Documentation#Creating a user]] **(POST)**:`/service/author/create/` <br>
