@@ -1,3 +1,7 @@
+
+API used to manage all aspects of user/author's followers on Konnection. It offers endpoints so users can follow, unfollow, check if follower and follower list.
+
+
 # Followers
 ## Available endpoints:
 
