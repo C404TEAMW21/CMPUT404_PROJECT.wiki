@@ -1,7 +1,7 @@
 API used to share Posts to your friends on Konnection. Posts will be sent to their Inbox.
 
 
-## 1.Sharing a Post to your friends
+## 1.Share a Post to your friends
 
 ### Endpoints
 **POST**: `/service/author/{id}/posts/{post-id}/share/`
