@@ -17,29 +17,8 @@ python manage.py createsuperuser
 
 
 
-## [Creating an author]
 
-### Endpoints
-**POST**: `/service/author/{id}/`
-
-Create a author account.
-
-### Endpoint Requirements
-None
-
-### Request Body
-| Request body | Required / optional | Description | Type |
-|:---:|---|---|---|
-|username| required | The user's desired username | String |
-|password| required | The user's desired password | String |
-
-### Sample Response
-The following is a sample response from the endpoint:
-```
-{}
-```
-
-## [Getting an Author Profile]
+## 2.Getting an Author Profile
 
 ### Endpoints
 **Get**: `/service/author/{id}/`
@@ -104,7 +83,29 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## [Authenticating an Author]
+## 3.Creating an author
+
+### Endpoints
+**POST**: `/service/author/{id}/`
+
+Create a author account.
+
+### Endpoint Requirements
+None
+
+### Request Body
+| Request body | Required / optional | Description | Type |
+|:---:|---|---|---|
+|username| required | The user's desired username | String |
+|password| required | The user's desired password | String |
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{}
+```
+
+## 4.Authenticating an Author
 
 ### Endpoints
 **POST**: `/service/author/auth/`
