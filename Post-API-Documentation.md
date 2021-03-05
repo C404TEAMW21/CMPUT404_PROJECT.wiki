@@ -129,3 +129,5 @@ The following is a sample response from the endpoint:
 }
 ```
 
+#4.Updating a post
+
