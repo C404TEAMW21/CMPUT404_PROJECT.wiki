@@ -3,10 +3,9 @@
 ### Endpoints
 **GET**: `/service/author/{author_id}/posts/`
 
-Getting a list of posted that belongs to the author_id. This is also a **paginated** endpoint.  
+**GET (Pagination)**: `/service/author/<AUTHOR_ID>/posts?page=1&size=20`
 
-⚠️**Note**:
- - Currently no pagination is implemented
+Getting a list of posted that belongs to the author_id. This is also a **paginated** endpoint.  
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose
@@ -19,6 +18,12 @@ Getting a list of posted that belongs to the author_id. This is also a **paginat
 
 **Sample header**
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Sample Params for Pagination 
+| Pramas | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| page | optional | Page number | Param | **Default**: 1
+| size | optional | Number of items in a page | Param | **Default**: 20
 
 ### Sample Response
 The following is a sample response from the endpoint:
@@ -58,7 +63,7 @@ Logged in user can create a new post.
 | contentType | optional | Content type of the post | Chars (max 18) | **Accepted Type**:  text/markdown, text/plain, text/html, application/base64, image/png;base64, image/jpeg;base64|
 | content | optional | Content of the post | JSON (max of 1GB) |
 | visibility | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC **Available types**: PUBLIC, FRIENDS|
-| unlisted | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC|
+| unlisted | optional | Description of the post | Chars (max 250) | **Default**: False|
 
 **Sample Payload**
 ```
@@ -108,7 +113,7 @@ The following is a sample response from the endpoint:
 ### Endpoints
 **GET**: `/service/author/{author_id}/posts/{post_id}`
 
-Getting a specific posted that belongs to the author_id by leveraging the post_id.   
+Getting a specific post that belongs to the author_id by leveraging the post_id.   
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose
@@ -206,7 +211,7 @@ The following is a sample response from the endpoint:
 # 5.Removing a post 
 
 ### Endpoints
-** DELETE**: `/service/author/{author_id}/posts/{post_id}`
+**DELETE**: `/service/author/{author_id}/posts/{post_id}`
 
 Author can remove a post that belongs to them. 
 
