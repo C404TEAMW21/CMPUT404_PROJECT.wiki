@@ -39,7 +39,7 @@ The following is a sample response from the endpoint:
 {}
 ```
 
-## [Getting an Author's Profile]
+## Getting an Author's Profile
 
 ### Endpoints
 **Get**: `/service/author/{id}/`
