@@ -19,7 +19,7 @@ API endpoints used to handle followers on the Konnection site.
 4. [[B unfollow A | Followers API Documentation#4b-unfollow-a]] **(DELETE)**: `/service/author/{authorA_id}/followers/{authorB_id}`<br>
 
 ## Post API
-1. [[Get a list of posts made by the author | Post API Documentation#1-getting-a-list-of-posts-made-by-logged-in-author]] **(GET)**: `/service/author/{author_id}/posts/`<br>
+1. [[Get a list of posts made by an author | Post API Documentation#1-getting-a-list-of-posts-made-by-an-author]] **(GET)**: `/service/author/{author_id}/posts/`<br>
 2. [[Create a new post | Post API Documentation#2-creating-a-new-post]] **(POST)**: `/service/author/{author_id}/posts/`<br>
 3. [[Get the public post| Post API Documentation#3-getting-the-public-post-of-an-author]] **(GET)**: `/service/author/{author_id}/posts/{post_id}`<br>
 [[Update the post| Followers API Documentation#1author-followers-list]] **(POST)**: `/service/author/{author_id}/posts/{post_id}`<br>
