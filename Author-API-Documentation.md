@@ -9,7 +9,7 @@ Character length for the following fields:
 
 
 
-## Creating a superuser
+## [Creating a superuser]
 Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
 ```
 python manage.py createsuperuser
@@ -17,18 +17,21 @@ python manage.py createsuperuser
 
 
 
-## Creating an author
+## [Creating an author]
 
 ### Endpoints
 **POST**: `/service/author/{id}/`
 
 Create a author account.
 
+### Endpoint Requirements
+None
+
 ### Request Body
 | Request body | Required / optional | Description | Type |
 |:---:|---|---|---|
-|username| required | The user's desired display name. | String |
-|password| required | The user's desired password. | String |
+|username| required | The user's desired username | String |
+|password| required | The user's desired password | String |
 
 ### Sample Response
 The following is a sample response from the endpoint:
@@ -36,6 +39,37 @@ The following is a sample response from the endpoint:
 {}
 ```
 
+## [Getting an Author's Profile]
+
+### Endpoints
+**Get**: `/service/author/{id}/`
+
+Getting an author's profile 
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose. 
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+        "username": "testing12",
+        "type": "UserType.author",
+        "id": "xxxxxxxxxxx",
+        "host": "",
+        "displayName": "",
+        "url": "",
+        "github": ""
+}
+```
 
 
 
