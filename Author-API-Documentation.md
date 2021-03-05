@@ -1,3 +1,4 @@
+API used to manage all aspects of user/author identity on Konnection. It offers endpoints so users can sign up, log in, update profile and retrieve profile.
 # User 
 This is page is all about creating a user
 
@@ -6,17 +7,7 @@ Character length for the following fields:
 - username: 3 characters or more 
 - password: 5 characters or more
 
-## Available endpoints:
 
-**sing up    (POST)**: `http://127.0.0.1:8000/service/author/create/`
-
-**get authenticated author  (GET)**: `http://127.0.0.1:8000/service/author/auth/`
-
-**update author (PUT)**: `http://127.0.0.1:8000/service/author/{id}/`
-
-**get author (GET)**: `http://127.0.0.1:8000/service/author/{id}/`
-
-**update author (PUT)**: `http://127.0.0.1:8000/service/author/{id}/`
 
 ## Creating a superuser
 Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
@@ -25,12 +16,27 @@ python manage.py createsuperuser
 ```
 
 
-## Creating a user
-### Browser 
-Visit the following URL in the browser 
+
+## Creating an author
+
+### Endpoints
+**POST**: `/service/author/{id}/`
+
+Create a author account.
+
+### Request Body
+| Request body | Required / optional | Description | Type |
+|:---:|---|---|---|
+|username| required | The user's desired display name. | String |
+|password| required | The user's desired password. | String |
+
+### Sample Response
+The following is a sample response from the endpoint:
 ```
-http://127.0.0.1:8000/service/author/create/
+{}
 ```
+
+
 
 
 ### Postman 
