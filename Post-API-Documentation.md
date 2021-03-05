@@ -185,7 +185,7 @@ The following is a sample response from the endpoint:
 }
 ```
 
-# 4.Updating a post
+## 4.Updating a post
 
 ### Endpoints
 **POST**: `/service/author/{author_id}/posts/{post_id}`
@@ -260,8 +260,7 @@ The following is a sample response from the endpoint:
 ```
 
 
-
-# 5.Removing a post 
+## 5.Removing a post 
 
 ### Endpoints
 **DELETE**: `/service/author/{author_id}/posts/{post_id}`
@@ -282,3 +281,68 @@ Author can remove a post that belongs to them.
 
 ### Sample Response
 No Response. Upon success returns 204 No Content
+
+
+## 6.Create a Post with a Specific ID
+
+### Endpoints
+**PUT**: `/service/author/{author_id}/posts/{post_id}`
+
+Author can create a post with a specific ID.
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose
+2. Logged in user must be approved by admin
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+**Sample Payload**
+```
+{
+  "title": "Title",                         # max 100 chars
+  "source": "http://example.com/source",    # type: url
+  "origin": "http://example.com/origin",    # type: url
+  "description": "A brief description",     # max 250 chars
+  "contentType": "text/html",               # max 18 chars
+  "content": "<h1>hello</h1>",              # upper limit of 1GB
+  "visibility": "PUBLIC",                   # default: PUBLIC
+  "unlisted": False                         # default: False
+}
+```
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+    "type": "post",
+    "title": "Second",
+    "id": "http://127.0.0.1:8000/author/58e438c5-6ba5-4aac-a044-e94dafc8d686/posts/a6971b8e-dffe-411b-8e3a-9edc4ad27ced/",
+    "source": "",
+    "origin": "",
+    "description": "",
+    "contentType": "text/markdown",
+    "content": null,
+    "author": {
+        "username": "follower2",
+        "type": "author",
+        "id": "58e438c5-6ba5-4aac-a044-e94dafc8d686",
+        "host": "http://127.0.0.1:8000",
+        "displayName": "",
+        "url": "",
+        "github": ""
+    },
+    "count": 0,
+    "size": 0,
+    "published": "2021-03-05T04:51:24.454584Z",
+    "visibility": "PUBLIC",
+    "unlisted": false,
+    "categories": []
+}
+```
+
+
