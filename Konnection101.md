@@ -1,5 +1,3 @@
-# Konnection101
-
 ## Helpful Backend Commands
 
 * **To create an admin user**: `python3 manage.py createsuperuser`. 
