@@ -20,10 +20,10 @@ API used to share Posts to your friends on Konnection. Posts will be sent to the
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
 
 ### Request Body
-| Request body | Required / optional | Description | Type |
-|:---:|---|---|---|
+| Request body | Required / optional | Description | Type |More|
+|:---:|---|---|---|---|
 |from| required | UUID of the Author sharing the Post | String |
-|share_to| required | UUID of the friend Author receiving the Post | String |
+|share_to| required | UUID of the friend Author receiving the Post | String | **Note**: If the string is "all" then it sends to all of the friends
 
 ### Sample Response
 The following is a sample response from the endpoint:
