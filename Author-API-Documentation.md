@@ -1,7 +1,7 @@
 API used to manage all aspects of user/author identity on Konnection. It offers endpoints so users can sign up, log in, update profile and retrieve profile.
 
 
-## Creating a superuser
+## Create a superuser
 Go to the same directory as `manage.py`, enter the following line into and follow the system instruction  
 ```
 python manage.py createsuperuser
@@ -10,7 +10,7 @@ python manage.py createsuperuser
 
 
 
-## 1.Getting an Author Profile
+## 1.Get an Author Profile
 
 ### Endpoints
 **Get**: `/service/author/{id}/`
