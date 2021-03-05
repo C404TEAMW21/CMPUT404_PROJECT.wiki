@@ -22,7 +22,7 @@ API endpoints used to handle followers on the Konnection site.
 1. [[Getting a list of posts of an author | Post API Documentation#1-getting-a-list-of-posts-of-an-author]] **(GET)**: `/service/author/{author_id}/posts/`<br>
 2. [[Creating a new post | Post API Documentation#2-creating-a-new-post]] **(POST)**: `/service/author/{author_id}/posts/`<br>
 3. [[Getting a specific public post of an author| Post API Documentation#3-getting-a-specific-public-post-of-an-author]] **(GET)**: `/service/author/{author_id}/posts/{post_id}`<br>
-[[Update the post| Followers API Documentation#1author-followers-list]] **(POST)**: `/service/author/{author_id}/posts/{post_id}`<br>
-[[Remove the post| Followers API Documentation#1author-followers-list]] **(DELETE)**: `/service/author/{author_id}/posts/{post_id}`<br>
+4. [[Updating a post| Post API Documentation#1author-followers-list]] **(POST)**: `/service/author/{author_id}/posts/{post_id}`<br>
+4. [[Remove the post| Followers API Documentation#1author-followers-list]] **(DELETE)**: `/service/author/{author_id}/posts/{post_id}`<br>
 [[Create a post with that post_id| Followers API Documentation#1author-followers-list]] **(PUT)**: `/service/author/{author_id}/posts/{post_id}`<br>
 
