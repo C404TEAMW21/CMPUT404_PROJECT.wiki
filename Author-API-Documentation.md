@@ -43,7 +43,7 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## 2.Getting Logged In Author Profile
+## 2.Get Logged In Author Profile
 
 ### Endpoints
 **GET**: `/service/author/auth/`
@@ -76,7 +76,7 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## 3.Creating an author
+## 3.Create an author
 
 ### Endpoints
 **POST**: `/service/author/create/`
@@ -98,7 +98,7 @@ The following is a sample response from the endpoint:
 {}
 ```
 
-## 4.Authenticating an Author
+## 4.Authenticate an Author
 
 ### Endpoints
 **POST**: `/service/author/auth/`
@@ -127,7 +127,7 @@ The following is a sample response from the endpoint:
 
 
 
-## 5.Updating an Author Profile
+## 5.Update an Author Profile
 
 ### Endpoints
 **PUT**: `/service/author/{id}/`
