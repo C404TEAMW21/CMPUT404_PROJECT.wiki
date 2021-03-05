@@ -104,6 +104,32 @@ The following is a sample response from the endpoint:
 }
 ```
 
+## [Authenticating an Author]
+
+### Endpoints
+**POST**: `/service/author/auth/`
+
+To authenticate/login an author. The endpoint will return a token belongs to that author after the authentication. 
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose. 
+
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+    "token":"dsfjosjfjsdlfnksanfk-noawenfon",
+}
+```
 
 
 
