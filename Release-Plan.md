@@ -25,11 +25,11 @@ We will prioritize time for testing prior to releases or work in a test-driven d
 Complete 50% of the user stories 
 
 ### Requirements to Complete
-- [ ] Complete 50% of the user stories 
-- [ ] Wireframes 
-- [ ] Document all API
-- [ ] Automated frontend and backend deployment 
-- [ ] Release planning and forecasts of future sprints
-- [ ] Project description and overview
+- [x] Complete 50% of the user stories 
+- [x] Wireframes 
+- [x] Document all API
+- [x] Automated frontend and backend deployment 
+- [x] Release planning and forecasts of future sprints
+- [x] Project description and overview
 ##
 </details>
