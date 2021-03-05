@@ -33,13 +33,13 @@ Getting an author's profile
 The following is a sample response from the endpoint:
 ```
 {
-        "username": "testing12",
-        "type": "UserType.author",
-        "id": "xxxxxxxxxxx",
-        "host": "",
-        "displayName": "",
-        "url": "",
-        "github": ""
+    "username": "test",
+    "type": "author",
+    "id": "6oidshfihfdiubw-12124",
+    "host": "https://konnection-client.herokuapp.com",
+    "displayName": "test",
+    "url": "https://konnection-client.herokuapp.com/author/6oidshfihfdiubw-12124",
+    "github": "https://blob.github.com"
 }
 ```
 
@@ -66,13 +66,13 @@ Getting the profile of the logged in author.
 The following is a sample response from the endpoint:
 ```
 {
-        "username": "testing12",
-        "type": "UserType.author",
-        "id": "xxxxxxxxxxx",
-        "host": "",
-        "displayName": "",
-        "url": "",
-        "github": ""
+    "username": "test",
+    "type": "author",
+    "id": "6oidshfihfdiubw-12124",
+    "host": "https://konnection-client.herokuapp.com",
+    "displayName": "test",
+    "url": "https://konnection-client.herokuapp.com/author/6oidshfihfdiubw-12124",
+    "github": "https://blob.github.com"
 }
 ```
 
