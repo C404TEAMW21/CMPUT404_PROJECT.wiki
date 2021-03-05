@@ -79,7 +79,7 @@ The following is a sample response from the endpoint:
 ### Endpoints
 **Get**: `/service/author/{authorA_id}/followers/{authorB_id}`
 
-Checking if author B follows author A
+Author B follows A and author B will be the follower of author A
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose
@@ -108,127 +108,26 @@ The following is a sample response from the endpoint:
 }
 ```
 
+## 4.B unfollow A
+### Endpoints
+**DELETE**: `/service/author/{authorA_id}/followers/{authorB_id}`
 
-# Followers
-## Available endpoints:
+Author B unfollows author A.
 
-**Follower list (GET)**: 
-`http://127.0.0.1:8000/service/author/{replace_me_author_id}/followers`
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose
+2. Logged in user must be approved by admin
 
-**Check if B follow A (GET)**: 
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
 
-`http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}`
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
 
-**B follow A (PUT)**: 
-
-`http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}`
-
-**B unfollow A (DELETE)**: 
-
-`http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}`
-
-⚠️ **Requirements**: 
-
-To access to these endpoints, the user has to be logged in (a.k.a with token provided) and approved by admin.
-
-## Getting Author's followers list
-### Endpoint (GET): `/service/author/{replace_me}/followers`
-1. Change request method to **GET**
-2. Login to admin page to grab a user id for testing 
-   **Note:**
-   - You may follow singing up an author instruction if there is no author available in the database
-   - You may follow creating a superuser instruction if you do not have admin access 
-3. Enter the following URL and replace `{replace_me}` with author ID
-```
-http://127.0.0.1:8000/service/author/{replace_me}/followers
-```
-3. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
-4. In current version of follower list, the respond data should look like the following 
-```
-{
-    "type": "followers",
-    "items": [
-        {
-            "username": "abc123",
-            "type": "Author",
-            "id": "63248785-c0b0-4e54-b2e9-4477ewfhiwefniwuen",
-            "host": "http://127.0.0.1:8000",
-            "displayName": "",
-            "url": "",
-            "github": ""
-        },
-        ...
-    ]
-}
-```
-
-## Checking if author B follows author A
-### Endpoint (GET): `/service/author/{replace_me_authorA}/followers/{replace_me_authorB}`
-1. Change request method to **GET**
-2. Login to admin page to grab a user id for testing 
-   **Note:**
-   - You may follow singing up an author instruction if there is no author available in the database
-   - You may follow creating a superuser instruction if you do not have admin access 
-3. Enter the following URL and replace `{replace_me}` with author ID 
-```
-http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}
-```
-3. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
-4. In current version of follower list, the respond data should look like the following 
-```
-{
-    "type": "follower",
-    "items": [
-        {
-            "status": true,
-            "author": "author A uuid",
-            "follower": "author B uuid"
-        }
-    ]
-}
-```
-
-## Author author B follow author A 
-### Endpoint (PUT): `/service/author/{replace_me_authorA}/followers/{replace_me_authorB}`
-1. Change request method to **PUT**
-2. Login to admin page to grab a user id for testing 
-   **Note:**
-   - Ensure that your token is belongs to author B
-   - You may follow singing up an author instruction if there is no author available in the database
-   - You may follow creating a superuser instruction if you do not have admin access 
-3. Enter the following URL and replace `{replace_me}` with author ID 
-```
-http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}
-```
-3. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
-4. In current version of follower list, the respond data should look like the following 
-```
-{
-    "type": "follow",
-    "items": [
-        {
-            "status": true,
-            "author": "author A uuid",
-            "follower": "author B uuid"
-        }
-    ]
-}
-```
-
-## Author author B unfollow author A 
-### Endpoint (DELETE): `/service/author/{replace_me_authorA}/followers/{replace_me_authorB}`
-1. Change request method to **DELETE**
-2. Login to admin page to grab a user id for testing 
-   **Note:**
-   - Ensure that your token is belongs to author B
-   - You may follow singing up an author instruction if there is no author available in the database
-   - You may follow creating a superuser instruction if you do not have admin access 
-3. Enter the following URL and replace `{replace_me}` with author ID 
-```
-http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_authorB}
-```
-3. In **Header**, insert **Authorization** with value `Token {Replace me}`. Token can be retrieve from making a sign in request or through admin page.
-4. In current version of follower list, the respond data should look like the following 
+### Sample Response
+The following is a sample response from the endpoint:
 ```
 {
     "type": "unfollow",
@@ -241,3 +140,4 @@ http://127.0.0.1:8000/service/author/{replace_me_authorA}/followers/{replace_me_
     ]
 }
 ```
+
