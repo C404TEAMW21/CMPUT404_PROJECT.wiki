@@ -1,4 +1,4 @@
-## 2.Checking if B Follow A
+## 1. Getting a list of posts made by the author 
 
 ### Endpoints
 **Get**: `/service/author/{authorA_id}/followers/{authorB_id}`
