@@ -133,6 +133,43 @@ The following is a sample response from the endpoint:
 
 
 
+## 5.Updating an Author Profile
+
+### Endpoints
+**PUT**: `/service/author/{id}/`
+
+Author to update their profile
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose. 
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Request Body
+| Request Body | Required / optional | Description | Type |
+|:---:|---|---|---|
+| displayName | optional | The user's desired display name | String |
+| github | optional | The user's desired GitHub URL | String |
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+        "username": "testing12",
+        "type": "UserType.author",
+        "id": "xxxxxxxxxxx",
+        "host": "",
+        "displayName": "",
+        "url": "",
+        "github": ""
+}
+```
+
 ### Postman 
 1. Change request method to **POST**
 2. Enter the following URL 
