@@ -73,8 +73,8 @@ Get a list of posts sent to {AUTHOR_ID}, only if you are authenticated as that A
 ### Accepted Payload
 | Payload | Required / optional | Description | Type | More |
 |:---:|---|---|---|---|
-| type | Required | Post Title | String | 
-| id | Required | Post source URL | UUID |
+| type | Required | The type of item | String | 
+| id | Required | Author ID who made the post | UUID |
 
 **Sample Payload**
 ```
