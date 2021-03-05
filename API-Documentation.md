@@ -1,12 +1,12 @@
 Welcome to the **Konnection** API Documentation home page! Listed below are quick links to access the documentation to all of the API endpoints used throughout the Konnection application. 
 
-## users API
-API endpoints used to handle accounts on the YEG Accessibility site.
+## Author API
+API endpoints used to handle authors and authors' profile on the Konnection site.
 
 * [[Create an account | users API Documentation#Creating a user]] : **`POST`**`/service/author/create/` <br>
-* [[Log in to your account | users API Documentation#Log in user]] : **`POST`**`/api/auth/login/`<br>
-* [[Log out of your account | users API Documentation#Log out user]] : **`POST`**`/api/auth/logout/`<br>
-
+* [[Authenticated an author | users API Documentation#Log in user]] : **`POST`**`/service/author/auth/`<br>
+* [[Update author profile | users API Documentation#Log out user]] : **`POST`**`/service/author/{id}/`<br>
+* [[Update author profile | users API Documentation#Log out user]] : **`POST`**`/service/author/{id}/`<br>
 
 sing up (POST): http://127.0.0.1:8000/service/author/create/
 
