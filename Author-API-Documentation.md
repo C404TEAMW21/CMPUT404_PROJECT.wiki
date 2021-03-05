@@ -71,7 +71,7 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## [Getting Logged In Author's Profile]
+## Getting Logged In Author's Profile
 
 ### Endpoints
 **POST**: `/service/author/{id}/`
