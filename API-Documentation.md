@@ -27,7 +27,7 @@ API endpoints used to handle followers on the Konnection site.
 [[Create a post with that post_id| Followers API Documentation#1author-followers-list]] **(PUT)**: `/service/author/{author_id}/posts/{post_id}`<br>
 
 ## Inbox API
-1. [[Get a list of posts sent to an author | Followers API Documentation#1author-followers-list]] **(GET)**: `/service/author/{author_id}/inbox`<br>
-1. [[Send a post | Followers API Documentation#1author-followers-list]] **(POST)**: `/service/author/{author_id}/inbox`<br>
-1. [[Empties the Inbox | Followers API Documentation#1author-followers-list]] **(DELETE)**: `/service/author/{author_id}/inbox`<br>
+1. [[Get a list of posts sent to an author | Inbox API Documentation#1-get-a-list-of-posts-sent-to-an-author]] **(GET)**: `/service/author/{author_id}/inbox`<br>
+2. [[Send a post | Inbox API Documentation#2-send-a-post]] **(POST)**: `/service/author/{author_id}/inbox`<br>
+3. [[Empties the Inbox | Inbox API Documentation#3-empties-the-inbox]] **(DELETE)**: `/service/author/{author_id}/inbox`<br>
 
