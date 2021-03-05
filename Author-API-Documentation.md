@@ -71,6 +71,28 @@ The following is a sample response from the endpoint:
 }
 ```
 
+## [Getting Logged In Author's Profile]
+
+### Endpoints
+**POST**: `/service/author/{id}/`
+
+Create a author account.
+
+### Endpoint Requirements
+None
+
+### Request Body
+| Request body | Required / optional | Description | Type |
+|:---:|---|---|---|
+|username| required | The user's desired username | String |
+|password| required | The user's desired password | String |
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{}
+```
+
 
 
 ### Postman 
