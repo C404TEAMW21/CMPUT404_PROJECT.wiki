@@ -1,7 +1,7 @@
 ## 1. Getting a list of posts made by the author 
 
 ### Endpoints
-**Get**: `/service/author/{author_id}/posts/`
+**GET**: `/service/author/{author_id}/posts/`
 
 Getting a list of posted that belongs to the author_id. This is also a **paginated** endpoint.  
 
@@ -41,3 +41,73 @@ The following is a sample response from the endpoint:
 | unlisted | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC|
 
 ## 2. Creating a new post
+### Endpoints
+**POST**: `/service/author/{author_id}/posts/`
+
+Logged in user can create a new post. 
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose
+2. Logged in user must be approved by admin
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Accepted Payload
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| title | Required | Post Title | Chars (max 100) | 
+| source | optional | Post source URL | URL |
+| origin | optional | Post origin URL | URL |
+| description | optional | Description of the post | Chars (max 250) |
+| contentType | optional | Content type of the post | Chars (max 18) | **Accepted Type**:  text/markdown, text/plain, text/html, application/base64, image/png;base64, image/jpeg;base64|
+| content | optional | Content of the post | JSON (max of 1GB) |
+| visibility | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC **Available types**: PUBLIC, FRIENDS|
+| unlisted | optional | Description of the post | Chars (max 250) | **Default**: PUBLIC|
+
+**Sample Payload**
+```
+{
+  "title": "Title",                         # max 100 chars
+  "source": "http://example.com/source",    # type: url
+  "origin": "http://example.com/origin",    # type: url
+  "description": "A brief description",     # max 250 chars
+  "contentType": "text/html",               # max 18 chars
+  "content": "<h1>hello</h1>",              # upper limit of 1GB
+  "visibility": "PUBLIC",                   # default: PUBLIC
+  "unlisted": False                         # default: False
+}
+```
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+  "type": "post",
+  "title": "New Title",
+  "id": "http://127.0.0.1:8000/author/ce350c18-4c0e-447b-b829-27685a6c37b9/posts/9fdf860d-7f23-4c34-857e-11af1ad9e20c/",
+  "source": "",
+  "origin": "",
+  "description": "here is the description",
+  "contentType": "text/markdown",
+  "content": null,
+  "author": {
+    "type": "UserType.superuser",
+    "id": "http://127.0.0.1:8000/author/ce350c18-4c0e-447b-b829-27685a6c37b9",
+    "host": "http://127.0.0.1:8000",
+    "displayName": "",
+    "URL": "",
+    "github": ""
+  },
+  "count": 0,
+  "size": 0,
+  "published": "2021-02-18T07:21:52.915800Z",
+  "visibility": "PUBLIC",
+  "unlisted": false
+}
+```
+
