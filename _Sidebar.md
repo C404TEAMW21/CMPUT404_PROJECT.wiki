@@ -3,6 +3,7 @@
 * [Wireframes](Wireframes)
 * [Deployment Strategy](Deployment-Strategy)
 * [User Stories](User-Stories)
+* [Release Plan](Release-Plan)
 * [Konnection101](Konnection101)
 
 
