@@ -71,27 +71,39 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## Getting Logged In Author's Profile
+## [Getting Logged In Author Profile]
 
 ### Endpoints
-**POST**: `/service/author/{id}/`
+**GET**: `/service/author/auth/`
 
-Create a author account.
+Getting the profile of the logged in author.
 
 ### Endpoint Requirements
-None
+1. Provide Token in the header for authentication purpose. 
 
-### Request Body
-| Request body | Required / optional | Description | Type |
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
 |:---:|---|---|---|
-|username| required | The user's desired username | String |
-|password| required | The user's desired password | String |
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
 
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
-{}
+{
+        "username": "testing12",
+        "type": "UserType.author",
+        "id": "xxxxxxxxxxx",
+        "host": "",
+        "displayName": "",
+        "url": "",
+        "github": ""
+}
 ```
+
 
 
 
