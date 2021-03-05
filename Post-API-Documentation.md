@@ -1,4 +1,4 @@
-## 1. Getting a list of posts an author
+## 1. Getting a list of posts of an author
 
 ### Endpoints
 **GET**: `/service/author/{author_id}/posts/`
