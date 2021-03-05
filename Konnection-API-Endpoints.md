@@ -5,6 +5,7 @@ Last Updated: Feb 19, 2021
 - [Post](#Post)
 - [Followers](#Followers)
 - [Inbox](#Inbox)
+- [Sharing](#Sharing)
 
 ## User
 ### `://service/author/create/`
@@ -170,14 +171,6 @@ Payload:
 }
 ``` 
 
-##### Follows (not yet implemented)
-Payload:
-```
-{
-  "type": "follow",
-}
-```
-
 ##### Likes (not yet implemented)
 Payload:
 ```
@@ -187,3 +180,16 @@ Payload:
 ``` 
 #### DELETE
 No payload required but has to be authenticated.
+
+## Sharing
+### `://service/author/{AUTHOR_ID}/posts/{POST_ID}`
+* Methods:
+  - POST: Author shares a Post with POST_ID to Author's friends
+
+Payload:
+```
+{
+  "from": UUID,     # UUID of Author that is sharing the post
+  "share_to": UUID  # UUID of Author's friend that will be receiving the post
+}
+``` 
