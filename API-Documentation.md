@@ -5,7 +5,7 @@ API endpoints used to handle authors account and authors' profile on the Konnect
 
 **⚠️Note:** Please reference to this instruction page for creating a [[superuser | Author API Documentation#Create a superuser]].
 1. [[Get an author profile | Author API Documentation#1get-an-author-profile]] **(GET)**: `/service/author/{id}/`<br>
-2. [[Get logged in author profile | Author API Documentation#2get-logged-in-author-profile]] **(GET)**: `/service/author/auth/`<br>
+2. [[Get logged in author profile | Author API Documentation#2get-logged-in-author-profile]] **(GET)**: `/service/author/me/`<br>
 3. [[Create an account | Author API Documentation#3create-an-author]] **(POST)**:`/service/author/create/` <br>
 4. [[Authenticate an author | Author API Documentation#4authenticate-an-author]] **(POST)**: `/service/author/auth/`<br>
 5. [[Update logged in author profile | Author API Documentation#5update-an-author-profile]] **(PUT)**: `/service/author/{id}/`<br>
