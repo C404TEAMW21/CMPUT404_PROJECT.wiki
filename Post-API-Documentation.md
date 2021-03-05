@@ -6,7 +6,7 @@
 Getting a list of posted that belongs to the author_id. This is also a **paginated** endpoint.  
 
 ⚠️**Note**:
-- Currently no pagination is implemented
+ - Currently no pagination is implemented
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose
