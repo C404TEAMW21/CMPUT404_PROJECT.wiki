@@ -3,9 +3,9 @@
 |:---:|---|---|
 |1|As an author I want to make public posts.|Done 3|
 |2|As an author I want to edit public posts.||
-|3|As an author, posts I create can link to images.|IFY|
+|3|As an author, posts I create can link to images.|Done 22|
 |4|As an author, posts I create can be images.|Done 6|
-|5|As a server admin, images can be hosted on my server.||
+|5|As a server admin, images can be hosted on my server.|Done 21|
 |6|As an author, posts I create can be private to another author||
 |7|As an author, posts I create can be private to my friends|Done 10|
 |8|As an author, I can share other author’s public posts||
@@ -20,7 +20,7 @@
 |17|As an author, I want to delete my own public posts.|Done 7|
 |18|As an author, I want to befriend local authors|Done 12|
 |19|As an author, I want to befriend remote authors||
-|20|As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]|Done 13 IFY|
+|20|As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]|Done 13|
 |21|As an author, when someone sends me a friends only-post I want to see the likes.||
 |22|As an author, comments on friend posts are private only to me the original author.||
 |23|As an author, I want un-befriend local and remote authors||
@@ -34,7 +34,7 @@
 |31|As an author, other authors cannot modify my shared to friends post.||
 |32|As an author, I want to comment on posts that I can access||
 |33|As an author, I want to like posts that I can access||
-|34|As an author, my server will know about my friends|Done 18 IFY|
+|34|As an author, my server will know about my friends|Done 18|
 |35|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.|Done 19|
 |36|As an author, I want to know if I have friend requests.|Done 9|
 |37|As an author I should be able to browse the public posts of everyone|Done 20|
