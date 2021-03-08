@@ -7,7 +7,7 @@
 |4|As an author, posts I create can be images.|Done 6|
 |5|As a server admin, images can be hosted on my server.||
 |6|As an author, posts I create can be private to another author||
-|7|As an author, posts I create can be private to my friends||
+|7|As an author, posts I create can be private to my friends|Done 10|
 |8|As an author, I can share other author’s public posts||
 |9|As an author, I can re-share other author’s friend posts to my friends||
 |10|As an author, posts I make can be in simple plain text|Done 4|
@@ -24,7 +24,7 @@
 |21|As an author, when someone sends me a friends only-post I want to see the likes.||
 |22|As an author, comments on friend posts are private only to me the original author.||
 |23|As an author, I want un-befriend local and remote authors||
-|24|As an author, I want to be able to use my web-browser to manage my profile||
+|24|As an author, I want to be able to use my web-browser to manage my profile|Done 8|
 |25|As an author, I want to be able to use my web-browser to manage/author my posts||
 |26|As a server admin, I want to be able add, modify, and remove authors.||
 |27|As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server|Done 1|
@@ -36,7 +36,7 @@
 |33|As an author, I want to like posts that I can access||
 |34|As an author, my server will know about my friends||
 |35|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count ||as a real friend.||
-|36|As an author, I want to know if I have friend requests.||
+|36|As an author, I want to know if I have friend requests.|Done 9|
 |37|As an author I should be able to browse the public posts of everyone||
 |38|As a server admin, I want to be able to add nodes to share with||
 |39|As a server admin, I want to be able to remove nodes and stop sharing with them.||
