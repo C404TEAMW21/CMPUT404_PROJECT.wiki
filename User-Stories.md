@@ -35,9 +35,9 @@
 |32|As an author, I want to comment on posts that I can access||
 |33|As an author, I want to like posts that I can access||
 |34|As an author, my server will know about my friends|Done 18 IFY|
-|35|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count ||as a real friend.|Done 19|
+|35|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.|Done 19|
 |36|As an author, I want to know if I have friend requests.|Done 9|
-|37|As an author I should be able to browse the public posts of everyone||
+|37|As an author I should be able to browse the public posts of everyone|Done 20|
 |38|As a server admin, I want to be able to add nodes to share with||
 |39|As a server admin, I want to be able to remove nodes and stop sharing with them.||
 |40|As a server admin, I can limit nodes connecting to me via authentication.||
