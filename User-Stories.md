@@ -26,16 +26,16 @@
 |23|As an author, I want un-befriend local and remote authors||
 |24|As an author, I want to be able to use my web-browser to manage my profile|Done 8|
 |25|As an author, I want to be able to use my web-browser to manage/author my posts|Done 14|
-|26|As a server admin, I want to be able add, modify, and remove authors.||
+|26|As a server admin, I want to be able add, modify, and remove authors.|Done 15|
 |27|As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server|Done 1|
 |28|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.||
-|29|As a server admin, I want a restful interface for most operations||
-|30|As an author, other authors cannot modify my public post||
+|29|As a server admin, I want a restful interface for most operations|Done 16|
+|30|As an author, other authors cannot modify my public post|Done 17|
 |31|As an author, other authors cannot modify my shared to friends post.||
 |32|As an author, I want to comment on posts that I can access||
 |33|As an author, I want to like posts that I can access||
-|34|As an author, my server will know about my friends||
-|35|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count ||as a real friend.||
+|34|As an author, my server will know about my friends|Done 18 IFY|
+|35|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count ||as a real friend.|Done 19|
 |36|As an author, I want to know if I have friend requests.|Done 9|
 |37|As an author I should be able to browse the public posts of everyone||
 |38|As a server admin, I want to be able to add nodes to share with||
