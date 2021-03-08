@@ -1,23 +1,23 @@
 
 | # | User Story | Status |
 |:---:|---|---|
-|1|As an author I want to make public posts.||
+|1|As an author I want to make public posts.|Done 3|
 |2|As an author I want to edit public posts.||
 |3|As an author, posts I create can link to images.||
-|4|As an author, posts I create can be images.||
+|4|As an author, posts I create can be images.|Done 6|
 |5|As a server admin, images can be hosted on my server.||
 |6|As an author, posts I create can be private to another author||
 |7|As an author, posts I create can be private to my friends||
 |8|As an author, I can share other author’s public posts||
 |9|As an author, I can re-share other author’s friend posts to my friends||
-|10|As an author, posts I make can be in simple plain text||
-|11|As an author, posts I make can be in CommonMark||
+|10|As an author, posts I make can be in simple plain text|Done 4|
+|11|As an author, posts I make can be in CommonMark|Done 5|
 |12|As an author, I want a consistent identity per server||
 |13|As a server admin, I want to host multiple authors on my server||
 |14|As a server admin, I want to share public images with users on other servers.||
 |15|As an author, I want to pull in my github activity to my “stream”||
-|16|As an author, I want to post posts to my “stream”||
-|17|As an author, I want to delete my own public posts.||
+|16|As an author, I want to post posts to my “stream”|Done 2|
+|17|As an author, I want to delete my own public posts.|Done 7|
 |18|As an author, I want to befriend local authors||
 |19|As an author, I want to befriend remote authors||
 |20|As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]||
@@ -27,7 +27,7 @@
 |24|As an author, I want to be able to use my web-browser to manage my profile||
 |25|As an author, I want to be able to use my web-browser to manage/author my posts||
 |26|As a server admin, I want to be able add, modify, and remove authors.||
-|27|As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server||
+|27|As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server|Done 1|
 |28|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.||
 |29|As a server admin, I want a restful interface for most operations||
 |30|As an author, other authors cannot modify my public post||
