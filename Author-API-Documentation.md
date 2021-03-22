@@ -171,7 +171,7 @@ The following is a sample response from the endpoint:
 ### Endpoints
 **GET**: `/service/authors/`
 
-To get a list of all authors 
+To get a list of all authors, excluding **superuser** and **not admin approved author**. 
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose. 
