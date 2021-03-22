@@ -182,7 +182,7 @@ Payload:
 No payload required but has to be authenticated.
 
 ## Sharing
-### `://service/author/{AUTHOR_ID}/posts/{POST_ID}`
+### `://service/author/{AUTHOR_ID}/posts/{POST_ID}/share`
 * Methods:
   - POST: Author shares a Post with POST_ID to Author's friends
 
