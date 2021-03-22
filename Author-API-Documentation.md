@@ -157,7 +157,7 @@ The following is a sample response from the endpoint:
 ```
 {
         "username": "testing12",
-        "type": "UserType.author",
+        "type": "author",
         "id": "xxxxxxxxxxx",
         "host": "",
         "displayName": "",
@@ -166,4 +166,40 @@ The following is a sample response from the endpoint:
 }
 ```
 
+## 6.Get all authors
+
+### Endpoints
+**GET**: `/service/authors/`
+
+To get a list of all authors 
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose. 
+2. Logged in user must be approved by admin
+
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+[
+    {
+        "username": "abc001",
+        "type": "author",
+        "id": "xxx",
+        "host": "xxx",
+        "displayName": "",
+        "url": "",
+        "github": ""
+    },
+    ...
+]
+```
 
