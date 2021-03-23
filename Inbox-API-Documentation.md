@@ -73,12 +73,37 @@ Get a list of posts sent to {AUTHOR_ID}, only if you are authenticated as that A
 ### Accepted Payload
 | Payload | Required / optional | Description | Type | More |
 |:---:|---|---|---|---|
-| id | Required | Author ID who made the post | UUID |
+| N/A | Required | Post object | JSON |
 
 **Sample Payload**
 ```
 {
-  "id": POST_ID    # must be valid UUID
+    "type": "post",
+    "title": "Post 1",
+    "id": "dffa67d9-0941-43b1-93bb-d9e094cbb8f6",
+    "source": "",
+    "origin": "",
+    "description": "",
+    "contentType": "text/markdown",
+    "content": "this is post text.",
+    "author": {
+        "username": "keanweng",
+        "type": "author",
+        "id": "39997d67-943d-4ed4-b95a-1addae5f9a0d",
+        "host": "https://konnection-client.herokuapp.com",
+        "displayName": "",
+        "url": "https://konnection-client.herokuapp.com/author/39997d67-943d-4ed4-b95a-1addae5f9a0d",
+        "github": ""
+    },
+    "count": 0,
+    "size": 0,
+    "published": "2021-03-23T21:05:45Z",
+    "visibility": "PUBLIC",
+    "unlisted": false,
+    "categories": [
+        "food",
+        "text"
+    ]
 }
 ```
 
@@ -86,7 +111,8 @@ Get a list of posts sent to {AUTHOR_ID}, only if you are authenticated as that A
 The following is a sample response from the endpoint:
 ```
 {
-    "Data": "Shared e29bdfa8-7d67-44c3-a56f-0222104ea98b with 5764d622-10f9-4e43-88d2-e00db14aa21a"
+    "data": "Shared post dffa67d9-0941-43b1-93bb-d9e094cbb8f6 with Author 70787514-3084-4324-ac82-33bb58e6cdab on https://konnection- 
+             client.herokuapp.com."
 }
 ```
 
@@ -112,7 +138,9 @@ Author can empty the inbox that belong to the author_id.
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
-{ }
+{
+    "data": "Deleted 2 messages."
+}
 ```
 
 
