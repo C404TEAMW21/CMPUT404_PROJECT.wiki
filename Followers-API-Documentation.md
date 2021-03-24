@@ -79,7 +79,7 @@ The following is a sample response from the endpoint:
 ### Endpoints
 **Get**: `/service/author/{authorA_id}/followers/{authorB_id}`
 
-Author B follows A and author B will be the follower of author A
+Author B follows A and author B will be the follower of author A. This endpoint is equivalent to sending friend request and the response object will be added to the inbox.
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose
