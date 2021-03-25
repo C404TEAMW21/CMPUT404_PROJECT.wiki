@@ -36,5 +36,5 @@ API endpoints used to handle followers on the Konnection site.
 1. [[Share a Post to your friends | Share API Documentation#1sharing-a-post-to-your-friends.]] **(POST)**: `/service/author/{id}/posts/{post_id}/share/`<be>
 
 ## Comments API
-1. [[Get a list of comments made by author and current user | Comments API Endpoint#1-getting-a-list-of-comments]] **(GET)**: `/service/author/{author_id}/posts/{post_id}/comments`<br>
-2. [[(IN CONSTRUCTION!!!) Create a comment | Comments-API-Endpoint#2-create-a-comment]] **(POST)**: `/service/author/{author_id}/posts/{post_id}/comments`<br>
+1. [[Get a list of comments made by author and current user | Comments API Endpoint#1-getting-a-list-of-comments]] **(GET)**:`/service/author/{author_id}/posts/{post_id}/comments`<br>
+2. [[(IN CONSTRUCTION!!!) Create a comment | Comments-API-Endpoint#2-create-a-comment]] **(POST)**:`/service/author/{author_id}/posts/{post_id}/comments`<br>
