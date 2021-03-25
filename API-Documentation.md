@@ -33,8 +33,8 @@ API endpoints used to handle followers on the Konnection site.
 3. [[Empties the Inbox | Inbox API Documentation#3-empties-the-inbox]] **(DELETE)**: `/service/author/{author_id}/inbox`<br>
 
 ## Share API 
-1. [[Share a Post to your friends | Share API Documentation#1sharing-a-post-to-your-friends.]] **(POST)**: `/service/author/{id}/posts/{post_id}/share/`<be>
+1. [[Share a Post to your friends | Share API Documentation#1sharing-a-post-to-your-friends.]] **(POST)**: `/service/author/{id}/posts/{post_id}/share/`<br>
 
 ## Comments API
-1. [[Get a list of comments made by author and current user | Comments API Endpoint#1-getting-a-list-of-comments]] **(GET)**:`/service/author/{author_id}/posts/{post_id}/comments`<br>
-2. [[(IN CONSTRUCTION!!!) Create a comment | Comments-API-Endpoint#2-create-a-comment]] **(POST)**:`/service/author/{author_id}/posts/{post_id}/comments`<br>
+1. [[Get a list of comments made by author and current user | Comments API Endpoint#1-getting-a-list-of-comments]] **(GET)**: `/service/author/{author_id}/posts/{post_id}/comments`<br>
+2. [[(IN CONSTRUCTION!!!) Create a comment | Comments-API-Endpoint#2-create-a-comment]] **(POST)**: `/service/author/{author_id}/posts/{post_id}/comments`<br>
