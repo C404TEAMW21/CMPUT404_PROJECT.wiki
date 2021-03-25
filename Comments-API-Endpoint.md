@@ -1,0 +1,96 @@
+## 1. Getting a list of comments
+
+### Endpoints
+**GET**: `/service/author/{author_id}/posts/{post_id}/comments`
+
+Get a list of comments that belong to the logged-in user and the author of the post.
+* NOTE: Authors can see all comments to their own posts.
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose
+2. Logged in user must be approved by admin
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Sample Params for Pagination 
+| Pramas | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| page | optional | Page number | Param | **Default**: 1
+| size | optional | Number of items in a page | Param | **Default**: 20
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+[
+    {
+        "type": "comment",
+        "id": "https://konnection-server.herokuapp.com//author/8e5a01f5-b9a2-436b-b29d-900a28d46068/posts/ede5c72c-afd9-4840-83d8-0de62e29e99f/comments/1c5f9de8-815b-421e-b938-a9aa40401660",
+        "author": {
+            "id": "58e438c5-6ba5-4aac-a044-e94dafc8d686",
+            "url": "",
+            "host": "http://127.0.0.1:8000",
+            "type": "author",
+            "github": "",
+            "username": "follower2",
+            "displayName": ""
+        },
+        "comment": "This is a comment",
+        "contentType": "text/markdown",
+        "published": "2021-03-23T04:39:26.333718Z"
+    }
+]
+```
+
+## 2. Create a comment
+### Endpoints
+**POST**: `/service/author/{author_id}/posts/{post_id}/comments`
+
+Logged-in user can create a new comment for a post.
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purpose
+2. Logged in user must be approved by admin
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Accepted Payload
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| comment| Required | Comment | Text | 
+| contentType | optional | Content type for the comment | Chars (max 18) | **Accepted Type**:  text/markdown, text/plain
+| author | Required | Author making the comment | JSON | See below for example
+
+**Sample Payload**
+```
+{   
+    "comment": "This is a comment",
+    "contentType": "text/markdown",
+    "author": {
+        "username": "follower2",
+        "type": "author",
+        "id": "58e438c5-6ba5-4aac-a044-e94dafc8d686",
+        "host": "http://127.0.0.1:8000",
+        "displayName": "",
+        "url": "",
+        "github": ""
+    }
+}
+```
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+[TO BE UPDATED]
+```
