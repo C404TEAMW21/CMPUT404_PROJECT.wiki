@@ -1,7 +1,7 @@
 ## 1. Get a list of posts sent to an author
 
 ### Endpoints
-**GET**: `/service/author/{author_id}/inbox`
+**GET**: `/api/author/{author_id}/inbox`
 
 Get a list of posts sent to {AUTHOR_ID}, only if you are authenticated as that Author
 
@@ -54,7 +54,7 @@ The following is a sample response from the endpoint:
 ## 2. Send a Post
 
 ### Endpoints
-**POST**: `/service/author/{author_id}/inbox`
+**POST**: `/api/author/{author_id}/inbox`
 
 Sends a Post JSON Object to {AUTHOR_ID}, only if you are authenticated as a Node
 
@@ -129,7 +129,7 @@ The following is a sample response from the endpoint:
 ## 3. Empties the Inbox 
 
 ### Endpoints
-**DELETE**: `/service/author/{author_id}/inbox`
+**DELETE**: `/api/author/{author_id}/inbox`
 
 Author can empty the inbox that belong to the author_id.
 
