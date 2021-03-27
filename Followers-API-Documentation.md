@@ -5,7 +5,7 @@ API used to manage all aspects of user/author's followers on Konnection. It offe
 ## 1.Author Followers List
 
 ### Endpoints
-**Get**: `/service/author/{author_id}/followers`
+**GET**: `/api/author/{author_id}/followers`
 
 Getting an author's follower list. 
 
@@ -44,7 +44,7 @@ The following is a sample response from the endpoint:
 ## 2.Checking if B Follow A
 
 ### Endpoints
-**Get**: `/service/author/{authorA_id}/followers/{authorB_id}`
+**GET**: `/api/author/{authorA_id}/followers/{authorB_id}`
 
 Checking if author B follows author A
 
@@ -77,7 +77,7 @@ The following is a sample response from the endpoint:
 
 ## 3.B follow A
 ### Endpoints
-**Get**: `/service/author/{authorA_id}/followers/{authorB_id}`
+**PUT**: `/api/author/{authorA_id}/followers/{authorB_id}`
 
 Author B follows A and author B will be the follower of author A. This endpoint is equivalent to sending friend request and the response object will be added to the inbox.
 
@@ -144,7 +144,7 @@ The following is a sample response from the endpoint:
 
 ## 4.B unfollow A
 ### Endpoints
-**DELETE**: `/service/author/{authorA_id}/followers/{authorB_id}`
+**DELETE**: `/api/author/{authorA_id}/followers/{authorB_id}`
 
 Author B unfollows author A.
 
