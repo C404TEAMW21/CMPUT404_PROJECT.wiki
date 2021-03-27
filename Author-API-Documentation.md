@@ -1,4 +1,4 @@
-API used to manage all aspects of user/author identity on Konnection. It offers endpoints so users can sign up, log in, update profile and retrieve profile.
+API used to manage all aspects of user/author identity on Konnection. It offers endpoints so users can sign up, log in, update and retrieve their profiles.
 
 
 ## Create a superuser
@@ -13,7 +13,7 @@ python manage.py createsuperuser
 ## 1.Get an Author Profile
 
 ### Endpoints
-**Get**: `/service/author/{id}/`
+**Get**: `/api/author/{id}/`
 
 Getting an author's profile 
 
@@ -46,12 +46,12 @@ The following is a sample response from the endpoint:
 ## 2.Get Logged In Author Profile
 
 ### Endpoints
-**GET**: `/service/author/auth/`
+**GET**: `/api/author/auth/`
 
 Getting the profile of the logged in author.
 
 ### Endpoint Requirements
-1. Provide Token in the header for authentication purpose. 
+1. Provide Token in the header for authentication purposes. 
 2. Logged in user must be approved by admin
 
 ### Request Header
@@ -79,7 +79,7 @@ The following is a sample response from the endpoint:
 ## 3.Create an author
 
 ### Endpoints
-**POST**: `/service/author/create/`
+**POST**: `/api/author/create/`
 
 Create a author account.
 
@@ -101,12 +101,12 @@ The following is a sample response from the endpoint:
 ## 4.Authenticate an Author
 
 ### Endpoints
-**POST**: `/service/author/auth/`
+**POST**: `/api/author/auth/`
 
 To authenticate/login an author. The endpoint will return a token belongs to that author after the authentication. 
 
 ### Endpoint Requirements
-1. Provide Token in the header for authentication purpose. 
+1. Provide Token in the header for authentication purposes. 
 2. Logged in user must be approved by admin
 
 ### Request Header
@@ -130,12 +130,12 @@ The following is a sample response from the endpoint:
 ## 5.Update an Author Profile
 
 ### Endpoints
-**PUT**: `/service/author/{id}/`
+**PUT**: `/api/author/{id}/`
 
 Author to update their profile
 
 ### Endpoint Requirements
-1. Provide Token in the header for authentication purpose. 
+1. Provide Token in the header for authentication purposes. 
 2. Logged in user must be approved by admin
 
 
@@ -169,12 +169,12 @@ The following is a sample response from the endpoint:
 ## 6.Get all authors
 
 ### Endpoints
-**GET**: `/service/authors/`
+**GET**: `/api/authors/`
 
 To get a list of all authors, excluding **superuser** and **not admin approved author**. 
 
 ### Endpoint Requirements
-1. Provide Token in the header for authentication purpose. 
+1. Provide Token in the header for authentication purposes. 
 2. Logged in user must be approved by admin
 
 
