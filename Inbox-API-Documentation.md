@@ -126,7 +126,41 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## 3. Empties the Inbox 
+## 3. Send a like
+**POST**: `/api/author/{author_id}/inbox`
+
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| type | required | Needs to be 'like' | text |
+| author | required | The person who is liking the post or comment | JSONField |
+| object | required | The URL to the post or comment | URL |
+
+**Sample Payload**
+```
+ {
+     "type": "like",
+     "author": {
+        "username": "username",
+        "type": "author",
+        "id": "c4dba4ce-7554-40f9-acf4-df8e2dc297e1",
+        "host": "https://konnection-server.herokuapp.com/",
+        "displayName": "User Name",
+        "url": "https://konnection-client.herokuapp.com/author/c4dba4ce-7554-40f9-acf4-df8e2dc297e1",
+        "github": ""
+    },
+     "object":"https://foreignserver.herokuapp.com/api/author/73f4af3d-7c9f-4ae2-bd14-e0acbce8fe8c/posts/aeaa5be4-8bea-4370-8fbd-b02d1eae8c12"
+}
+```
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+    "data": "Sent like to post https://cyver.herokuapp.com/api/author/73f4af3d-7c9f-4ae2-bd14-e0acbce8fe8c/posts/aeaa5be4-8bea-4370-8fbd-b02d1eae8c12 on 127.0.0.1:8000."
+}
+```
+
+## 4. Empties the Inbox 
 
 ### Endpoints
 **DELETE**: `/api/author/{author_id}/inbox`
