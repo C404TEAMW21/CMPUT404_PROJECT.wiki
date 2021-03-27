@@ -1,9 +1,9 @@
 ## 1. Getting a list of posts of an author
 
 ### Endpoints
-**GET**: `/service/author/{author_id}/posts/`
+**GET**: `/api/author/{author_id}/posts/`
 
-**GET (Pagination)**: `/service/author/<AUTHOR_ID>/posts?page=1&size=20`
+**GET (Pagination)**: `/api/author/<AUTHOR_ID>/posts?page=1&size=20`
 
 Getting a list of posted that belongs to the author_id. This is also a **paginated** endpoint.  
 
@@ -65,7 +65,7 @@ The following is a sample response from the endpoint:
 
 ## 2. Creating a new post
 ### Endpoints
-**POST**: `/service/author/{author_id}/posts/`
+**POST**: `/api/author/{author_id}/posts/`
 
 Logged in user can create a new post. 
 
@@ -139,7 +139,7 @@ The following is a sample response from the endpoint:
 
 
 ### Endpoints
-**GET**: `/service/author/{author_id}/posts/{post_id}`
+**GET**: `/api/author/{author_id}/posts/{post_id}`
 
 Getting a specific post that belongs to the author_id by leveraging the post_id.   
 
@@ -188,7 +188,7 @@ The following is a sample response from the endpoint:
 ## 4.Updating a post
 
 ### Endpoints
-**POST**: `/service/author/{author_id}/posts/{post_id}`
+**POST**: `/api/author/{author_id}/posts/{post_id}`
 
 Author can update a specific post.
 
@@ -263,7 +263,7 @@ The following is a sample response from the endpoint:
 ## 5.Removing a post 
 
 ### Endpoints
-**DELETE**: `/service/author/{author_id}/posts/{post_id}`
+**DELETE**: `/api/author/{author_id}/posts/{post_id}`
 
 Author can remove a post that belongs to them. 
 
@@ -286,7 +286,7 @@ No Response. Upon success returns 204 No Content
 ## 6.Create a Post with a Specific ID
 
 ### Endpoints
-**PUT**: `/service/author/{author_id}/posts/{post_id}`
+**PUT**: `/api/author/{author_id}/posts/{post_id}`
 
 Author can create a post with a specific ID.
 
