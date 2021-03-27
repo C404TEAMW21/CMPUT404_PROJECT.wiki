@@ -1,5 +1,7 @@
 API used to list likes/liked for a post, a comment, or an author.
 
+**Note:** To create a like, use the inbox endpoint!
+
 ## 1. List likes for a post
 ### Endpoints
 **GET**: `/api/author/{author_id}/posts/{post_id}/likes`
