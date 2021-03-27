@@ -38,3 +38,9 @@ API endpoints used to handle followers on the Konnection site.
 ## Comments API
 1. [[Get a list of comments made by author and current user | Comments API Endpoint#1-getting-a-list-of-comments]] **(GET)**: `/api/author/{author_id}/posts/{post_id}/comments`<br>
 2. [[(IN CONSTRUCTION!!!) Create a comment | Comments-API-Endpoint#2-create-a-comment]] **(POST)**: `/api/author/{author_id}/posts/{post_id}/comments`<br>
+
+## Likes API
+1. [[Likes for a post| Likes API Documentation#1-list-likes-for-a-post]] **(GET)**: `/api/author/{author_id}/posts/{post_id}/likes`<br>
+2. [[Likes for a comment| Likes API Documentation#2-list-likes-for-a-commend]] **(GET)**: `/api/author/{author_id}/posts/{post_id}/comments/{comment_id}/likes`<br>
+3. [[liked by an author| Likes API Documentation#3-list-liked-for-an-author]] **(GET)**: `/api/author/{author_id}/liked`<br>
+
