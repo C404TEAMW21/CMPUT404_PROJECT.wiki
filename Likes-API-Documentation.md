@@ -30,7 +30,7 @@ The following is a sample response from the endpoint:
 ]
 ```
 
-## 2. List likes for a commend
+## 2. List likes for a comment
 ### Endpoints
 **GET**: `/api/author/{author_id}/posts/{post_id}/comments/{comment_id}/likes`
 
