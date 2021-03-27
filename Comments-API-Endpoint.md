@@ -1,7 +1,7 @@
 ## 1. Getting a list of comments
 
 ### Endpoints
-**GET**: `/service/author/{author_id}/posts/{post_id}/comments`
+**GET**: `/api/author/{author_id}/posts/{post_id}/comments`
 
 Get a list of comments that belong to the logged-in user and the author of the post.
 * NOTE: Authors can see all comments to their own posts.
@@ -49,7 +49,7 @@ The following is a sample response from the endpoint:
 
 ## 2. Create a comment
 ### Endpoints
-**POST**: `/service/author/{author_id}/posts/{post_id}/comments`
+**POST**: `/api/author/{author_id}/posts/{post_id}/comments`
 
 Logged-in user can create a new comment for a post.
 
