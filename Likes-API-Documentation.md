@@ -58,7 +58,7 @@ The following is a sample response from the endpoint:
 
 ## 3. List liked for an author
 ### Endpoints
-**GET**: `/api/author/c4dba4ce-7554-40f9-acf4-df8e2dc297e1/liked`
+**GET**: `/api/author/{author_id}/liked`
 
 ### Sample Response:
 The following is a sample response from the endpoint:
