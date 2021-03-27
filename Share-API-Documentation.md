@@ -4,7 +4,7 @@ API used to share Posts to your friends on Konnection. Posts will be sent to the
 ## 1.Share a Post to your friends
 
 ### Endpoints
-**POST**: `/service/author/{id}/posts/{post-id}/share/`
+**POST**: `/api/author/{id}/posts/{post-id}/share/`
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purpose
@@ -28,5 +28,5 @@ API used to share Posts to your friends on Konnection. Posts will be sent to the
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
-"Shared e29bdfa8-7d67-44c3-a56f-0222104ea98b with 5764d622-10f9-4e43-88d2-e00db14aa21a"
+"data": "Shared Post c49d6666-8172-4e24-b011-9e1eb4789ea9 with Author ab808470-698d-41c3-8c15-d139ff6f1527 on konnection-server.herokuapp.com."
 ```
