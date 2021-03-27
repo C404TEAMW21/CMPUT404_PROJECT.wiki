@@ -52,19 +52,7 @@ The following is a sample response from the endpoint:
         },
         "object": "http://127.0.0.1:8000/api/author/1e5a01f5-b9a2-436b-b29d-900a28d46068/posts/2ed70465-0e94-4049-a472-167229a11c78/comments/3ad70465-0e94-4049-a472-167229a11c78"
     },
-    {
-        "type": "like",
-        "author": {
-            "id": "9e5a01f5-b9a2-436b-b29d-900a28d46068",
-            "url": "http://this.is.a.host/author/author_id",
-            "host": "http://this.is.a.host",
-            "type": "author",
-            "github": "",
-            "username": "object",
-            "displayName": ""
-        },
-        "object": "http://127.0.0.1:8000/api/author/1e5a01f5-b9a2-436b-b29d-900a28d46068/posts/2ed70465-0e94-4049-a472-167229a11c78/comments/3ad70465-0e94-4049-a472-167229a11c78"
-    }
+    ...
 ]
 ```
 
