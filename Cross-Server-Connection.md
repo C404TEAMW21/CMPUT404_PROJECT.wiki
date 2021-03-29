@@ -4,13 +4,17 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 **Note**: Please reach out to us for getting the basic authentication credentials. 
 
 ### Team 2
-**Host**: https://cyver.herokuapp.com/
+**Backend Host**: https://cyver.herokuapp.com/
+
+**Frontend Host**: https://qonnectionz.netlify.app/
 
 ### Team 6
-**Host**: http://yonder.moe/
+**Host**: https://team6-project-socialdistrib.herokuapp.com/
+
+**Documentation** https://github.com/jnrizvi/CMPUT404-project-socialdistribution/wiki
 
 ### Team 8
-**Host**: https://team6-project-socialdistrib.herokuapp.com/
+**Host**: http://yonder.moe/
 
 ## Meeting Minutes
 <details>
