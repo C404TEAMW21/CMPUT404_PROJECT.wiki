@@ -12,6 +12,41 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 ### Team 8
 **Host**: https://team6-project-socialdistrib.herokuapp.com/
 ### Meeting Minutes
+
+<details>
+<summary>March 20, 2021</summary>
+
+- **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
+
+- **Attendance**: Ian, Kean, Hailan, Anas, Justin
+
+### Summary
+- Discussion about authentication and we have decided to leverage on universal credential for basic auth 
+ 
+- Decided on API accepting and returning object 
+
+### Notes
+
+- Endpoints that are needed to support for cross sever functionality (Follow, Send post to inbox, Send like to inbox and POST comment)
+
+- Hazel gave Team 6 team approval to change urls to anything they want, but* Hailan mentions that we can just save the URLs as coolbears.ca/service or coolbears.ca/api so maybe we don’t have to force anyone to change it.
+
+  - **Meeting outcomes**: Team 6 has changed their url route to begin with API instead of service 
+
+- Anas/Justin’s groups got approval from Zoe to go with follow/followback -> friend. No accept/rejecting of friend requests.
+
+- All teams should provide basic authentication to access to their sever.
+
+
+
+### Progress of groups 
+- **Team 2**: Likes, Posts to Inbox done, and Follows done, Comments TODO, Get All Authors WIP 
+- **Team 8**: Likes, Posts to Inbox both in progress, Follows in progress, Comments TODO, Get All Authors Done
+- **Team 12**: Likes to Inbox in progress, Posts to Inbox done, and Follows done, Comments in progress, Get All Authors TODO
+
+
+</details>
+
 <details>
 <summary>March 13, 2021</summary>
 
@@ -54,6 +89,5 @@ GET /api/authors/
 
 - Ian’s team will change their endpoints to be prefixed with /api instead of /service.
 
-
-
 </details>
+
