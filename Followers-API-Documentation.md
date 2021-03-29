@@ -228,6 +228,21 @@ Author B unfollows author A.
 **Sample header**
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
 
+### Accepted Payload 
+**Note**: Only **JSON** object is accepted 
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| host | Required | Host url of the author A | JSON Object | Please ensure that correct host url is passed. |
+
+
+**Sample Payload**
+```
+{
+    "host":"https://konnection-client.herokuapp.com",
+}
+```
+
+
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
