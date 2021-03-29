@@ -1,1 +1,59 @@
-# Hi
+To fulfil the requirement of peer-to-peer related user stories, our team have connected with team 2 and 8. We have also instructed to collaborate with team 6 for the peer-to-peer related. 
+
+## Connected Teams
+**Note**: Please reach out to us for getting the basic authentication credentials. 
+
+### Team 2
+**Host**: https://cyver.herokuapp.com/
+
+### Team 6
+**Host**: http://yonder.moe/
+
+### Team 8
+**Host**: https://team6-project-socialdistrib.herokuapp.com/
+### Meeting Minutes
+<details>
+<summary>March 13, 2021</summary>
+
+- **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
+
+- **Attendance**: Ian, Kean, Hailan, Anas, Vinny, Justin
+
+### Summary
+- High-level overview about our design decision 
+- Changing url route to be consistent across all teams 
+
+### Notes
+- As of right now, our teams are not planning on doing a “following” list. Only doing a followers list for now.
+
+- Tentatively, we’re ok with interpreting “following” as the such: A follows B, (no request -> no accept/reject needed). A will start receiving all of B’s public posts that they create from then on.
+If B follows A back, now they are “friends”, are A will also start receiving B’s private posts (along with public posts). (B also receives A’s posts as well, since the relationship is now 2-way).
+
+- How are we going to follow, send posts, and like things from other people’s server?
+Justin follows Ian by using Ian server’s PUT FOLLOWER endpoint. Ian’s server will handle sending it to Ian’s inbox.
+
+- Justin likes Ian’s post by sending it to Ian’s INBOX endpoint. Ian’s server will handle STORING IT AS A LIKE model (back-end), so that clearing the inbox does not delete the like from the post/comment.
+
+- Let’s say Ian is following Justin. When Justin makes a post, his server/front-end should send it to Ian’s INBOX endpoint.
+
+- More details of how to use these endpoints below:
+AUTHOR ID and FOREIGN AUTHOR ID are just UUIDs. Sometimes they will probably have no use/meaning.
+
+- Author “id” field should just be UUID, so other servers know what to send for {AUTHOR_ID} for the endpoints below.
+FOLLOWs are made by PUT’ing the WHOLE FOREIGN AUTHOR OBJECT. 
+PUT /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
+
+- POSTS are POSTed to inboxes by sending the WHOLE POST OBJECT.
+POST /api/author/{AUTHOR_ID}/inbox
+
+- LIKEs are POSTed to inboxes by sending the WHOLE LIKE OBJECT.
+POST /api/author/{AUTHOR_ID}/inbox
+
+- Every server should have an endpoint to return all authors stored on that server. (to support search across servers. Otherwise it’s very difficult to follow an author on another server).
+GET /api/authors/
+
+- Ian’s team will change their endpoints to be prefixed with /api instead of /service.
+
+
+
+</details>
