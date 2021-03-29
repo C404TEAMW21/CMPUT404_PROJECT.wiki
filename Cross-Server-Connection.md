@@ -11,7 +11,60 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 
 ### Team 8
 **Host**: https://team6-project-socialdistrib.herokuapp.com/
+
 ### Meeting Minutes
+<details>
+<summary>March 27, 2021</summary>
+
+- **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
+
+- **Attendance**: Ian, Kean, Hailan, Anas, Justin
+
+### Summary
+- Discussion about authentication and we have decided to leverage on universal credential for basic auth 
+ 
+- Decided on API accepting and returning object 
+
+###  Notes
+- **PUT**: /api/author/1ec97026-87b2-4050-aca1-9d74f62ed3ab/followers/52a02beb-cde2-40cc-a58d-5bdcab6237e0/
+   - Example json of the accepting payload
+   - ON SUCCESS (yes, they are following): 201 CREATED. shouldn’t really matter though.
+   - ON FAILURE shouldn’t matter. just not a 2xx code.
+
+```
+{
+    "type": "follow",      
+    "actor":{
+        "type":"author",
+        "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+        "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+        "host":"http://127.0.0.1:5454/",
+        "displayName":"Greg Johnson",
+        "github": "http://github.com/gjohnson"
+    },
+    "object":{
+        "type":"author",
+        # ID of the Author
+        "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+        # the home host of the author
+        "host":"http://127.0.0.1:5454/",
+        # the display name of the author
+        "displayName":"Lara Croft",
+        # url to the authors profile
+        "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+        # HATEOS url for Github API
+        "github": "http://github.com/laracroft"
+    }
+}
+```
+- **Delete**: /api/author/1ec97026-87b2-4050-aca1-9d74f62ed3ab/followers/52a02beb-cde2-40cc-a58d-5bdcab6237e0/
+   - ON SUCCESS (yes, it was deleted): 200 OK or 204 No Content.
+   - ON FAILURE: 404 Not Found (maybe not even following in the first place).
+
+
+
+
+</details>
 
 <details>
 <summary>March 20, 2021</summary>
@@ -43,7 +96,7 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 - **Team 2**: Likes, Posts to Inbox done, and Follows done, Comments TODO, Get All Authors WIP 
 - **Team 8**: Likes, Posts to Inbox both in progress, Follows in progress, Comments TODO, Get All Authors Done
 - **Team 12**: Likes to Inbox in progress, Posts to Inbox done, and Follows done, Comments in progress, Get All Authors TODO
-
+***
 
 </details>
 
@@ -88,6 +141,8 @@ POST /api/author/{AUTHOR_ID}/inbox
 GET /api/authors/
 
 - Ian’s team will change their endpoints to be prefixed with /api instead of /service.
+
+***
 
 </details>
 
