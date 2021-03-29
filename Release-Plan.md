@@ -31,5 +31,22 @@ Complete 50% of the user stories
 - [x] Automated frontend and backend deployment 
 - [x] Release planning and forecasts of future sprints
 - [x] Project description and overview
+</details>
+
+
+## Sprint 2
+<details>
+<summary>Release Plan</summary>
+
+### Milestone 
+Complete 50% of the remote server related user stories 
+
+### Requirements to Complete
+- [x] Complete 50% of the user stories 
+- [x] Connect with team 6 
+- [x] Connect with two more team for future submission (if possible)
+- [x] Update existing feature to support cross server connection 
+- [x] Update project documentation
+- [x] Update Project description and overview
 ##
 </details>
