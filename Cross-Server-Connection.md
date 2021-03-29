@@ -14,7 +14,7 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 
 ## Meeting Minutes
 <details>
-<summary>March 27, 2021 (Team 2 & 8)</summary>
+<summary>March 27, 2021 - Saturday (Team 2 & 8)</summary>
 
 - **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
 
@@ -67,7 +67,28 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 </details>
 
 <details>
-<summary>March 20, 2021 (Team 2 & 8)</summary>
+<summary>March 22, 2021 - Monday (Team 6)</summary>
+
+- **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
+
+- **Attendance**: Ian, Kean, Hailan, Monica, Amy, Fraser, Tim, Ryan, Jawad, Mustafa
+
+
+### Summary
+- High-level overview on peer-to-peer connection strategies 
+ 
+
+
+###  Notes
+- We (Team 12) have demonstrated endpoint to be used for cross server usage (authors and followers)
+- Team 6 has requested the follower api to be similar with the project requirement 
+- Team 6 has agreed on the universal basic authenticated suggested by our team. 
+- Both teams tested get all authors endpoint to prove basic authentication is working. 
+
+</details>
+
+<details>
+<summary>March 20, 2021 - Saturday (Team 2 & 8)</summary>
 
 - **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
 
@@ -101,7 +122,7 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 </details>
 
 <details>
-<summary>March 13, 2021 (Team 2 & 8)</summary>
+<summary>March 13, 2021 - Saturday (Team 2 & 8)</summary>
 
 - **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
 
