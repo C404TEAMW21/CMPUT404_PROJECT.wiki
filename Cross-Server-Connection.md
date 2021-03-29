@@ -69,7 +69,7 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 <details>
 <summary>March 22, 2021 - Monday (Team 6)</summary>
 
-- **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
+- **Location&Time**: Google Hangout call 4:00 PM - 4:45 PM & 6:10 PM - 7:50 PM
 
 - **Attendance**: Ian, Kean, Hailan, Monica, Amy, Fraser, Tim, Ryan, Jawad, Mustafa
 
