@@ -12,9 +12,9 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 ### Team 8
 **Host**: https://team6-project-socialdistrib.herokuapp.com/
 
-### Meeting Minutes
+## Meeting Minutes
 <details>
-<summary>March 27, 2021</summary>
+<summary>March 27, 2021 (Team 2 & 8)</summary>
 
 - **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
 
@@ -67,7 +67,7 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 </details>
 
 <details>
-<summary>March 20, 2021</summary>
+<summary>March 20, 2021 (Team 2 & 8)</summary>
 
 - **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
 
@@ -101,7 +101,7 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 </details>
 
 <details>
-<summary>March 13, 2021</summary>
+<summary>March 13, 2021 (Team 2 & 8)</summary>
 
 - **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
 
