@@ -21,6 +21,40 @@ Getting an author's follower list.
 **Sample header**
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
 
+### Accepted Payload 
+**Note**: Only **JSON** object is accepted 
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| type | Optional | Action Type | JSON field | 
+| summary | Optional | Description of the action | JSON Field | 
+| actor | Required | Author object that is going to follow another author | JSON Object | Please ensure that correct author object is passed. Required fields: <br /> **type, id, url, host displayName, and github** |
+| object | Required | Author object that is being followed | JSON Object | Please ensure that correct author object is passed. Required fields: <br /> **type, id, url, host displayName, and github** |
+
+
+**Sample Payload**
+```
+{
+    "type": "Follow",      
+    "summary":"AuthorA wants to follow AuthorB",
+    "actor":{
+        "type":"author",                                                        
+        "id":"1d698d25ff008f7538453c120f581471",
+        "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+        "host":"http://team6/",
+        "displayName":"AuthorA",
+        "github": ""
+    },
+    "object":{
+        "type":"author",
+        "id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+        "host":"https://konnection-client.herokuapp.com",
+        "displayName":"AuthorB",
+        "url":"",
+        "github": "http://github.com/AuthorB"
+    }
+}
+```
+
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
@@ -59,6 +93,40 @@ Checking if author B follows author A
 
 **Sample header**
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Accepted Payload 
+**Note**: Only **JSON** object is accepted 
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| type | Optional | Action Type | JSON field | 
+| summary | Optional | Description of the action | JSON Field | 
+| actor | Required | Author object that is going to follow another author | JSON Object | Please ensure that correct author object is passed. Required fields: <br /> **type, id, url, host displayName, and github** |
+| object | Required | Author object that is being followed | JSON Object | Please ensure that correct author object is passed. Required fields: <br /> **type, id, url, host displayName, and github** |
+
+
+**Sample Payload**
+```
+{
+    "type": "Follow",      
+    "summary":"AuthorA wants to follow AuthorB",
+    "actor":{
+        "type":"author",                                                        
+        "id":"1d698d25ff008f7538453c120f581471",
+        "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+        "host":"http://team6/",
+        "displayName":"AuthorA",
+        "github": ""
+    },
+    "object":{
+        "type":"author",
+        "id":"9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+        "host":"https://konnection-client.herokuapp.com",
+        "displayName":"AuthorB",
+        "url":"",
+        "github": "http://github.com/AuthorB"
+    }
+}
+```
 
 ### Sample Response
 The following is a sample response from the endpoint:
