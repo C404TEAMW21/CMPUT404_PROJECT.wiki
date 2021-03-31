@@ -1,4 +1,4 @@
-To fulfil the requirement of peer-to-peer related user stories, our team have connected with team 2 and 8. We have also instructed to collaborate with team 6 for the peer-to-peer related. 
+To fulfil the requirement of peer-to-peer related user stories, our team have connected with team 2 and 8. We have also instructed to collaborate with team 6 to work on the peer-to-peer related stories. 
 
 ## Connected Teams
 **Note**: Please reach out to us for getting the basic authentication credentials. 
