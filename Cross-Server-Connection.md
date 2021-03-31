@@ -92,6 +92,7 @@ Since most of the endpoints are safeguarded with basic auth and admin approval, 
 - Team 6 has requested the follower api to be similar with the project requirement 
 - Team 6 has agreed on the universal basic authenticated suggested by our team. 
 - Both teams tested get all authors endpoint to prove basic authentication is working. 
+- Team 6 has agreed on using id as the author object. 
 
 </details>
 
