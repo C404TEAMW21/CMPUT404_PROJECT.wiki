@@ -38,9 +38,9 @@
 |35|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.|Done 19|
 |36|As an author, I want to know if I have friend requests.|Done 9|
 |37|As an author I should be able to browse the public posts of everyone|Done 20|
-|38|As a server admin, I want to be able to add nodes to share with||
-|39|As a server admin, I want to be able to remove nodes and stop sharing with them.||
-|40|As a server admin, I can limit nodes connecting to me via authentication.||
-|41|As a server admin, node to node connections can be authenticated with HTTP B||asic Auth||
-|42|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!||
+|38|As a server admin, I want to be able to add nodes to share with|Done 23|
+|39|As a server admin, I want to be able to remove nodes and stop sharing with them.|Done 24|
+|40|As a server admin, I can limit nodes connecting to me via authentication.|Done 25|
+|41|As a server admin, node to node connections can be authenticated with HTTP Basic Auth|Done 26|
+|42|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!|Done 27|
 |43|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)||
