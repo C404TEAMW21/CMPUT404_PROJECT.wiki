@@ -16,6 +16,10 @@ To fulfil the requirement of peer-to-peer related user stories, our team have co
 ### Team 8
 **Host**: http://yonder.moe/
 
+## Peer-to-Peer Server Connection Design Strategies 
+Since most of the endpoints are safeguarded with basic auth and admin approval, all team will be creating a universal credential that would work for all Peer-to-Peer server connection. To ensure that we are not exposing the sensitive information to the user, our team has decided to store all of the credential at the backend server and cross server request will be made through the backend server. 
+
+
 ## Meeting Minutes
 <details>
 <summary>March 27, 2021 - Saturday (Team 2 & 8)</summary>
