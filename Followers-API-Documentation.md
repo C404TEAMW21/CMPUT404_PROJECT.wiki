@@ -75,9 +75,9 @@ The following is a sample response from the endpoint:
 }
 ```
 **Response Status Code**
-200 OK: If the all requirements are fulfilled
-400 Bad Request: If the author ID is invalid 
-401 Unauthorized: If basic auth or token is not provided 
+* 200 OK: If the all requirements are fulfilled
+* 400 Bad Request: If the author ID is invalid 
+* 401 Unauthorized: If basic auth or token is not provided 
 
 ## 2.Checking if B Follow A
 
@@ -148,9 +148,9 @@ The following is a sample response from the endpoint:
 ```
 
 **Response Status Code**
-200 OK: If the all requirements are fulfilled
-400 Bad Request: If the either of the author IDs is invalid 
-401 Unauthorized: If basic auth or token is not provided 
+* 200 OK: If the all requirements are fulfilled
+* 400 Bad Request: If the either of the author IDs is invalid 
+* 401 Unauthorized: If basic auth or token is not provided 
 
 ## 3.B follow A
 ### Endpoints
@@ -205,10 +205,10 @@ Author B follows A and author B will be the follower of author A. This endpoint 
 ```
 
 **Response Status Code**
-200 OK: If the all requirements are fulfilled 
-400 Bad Request: If the either of the author IDs is invalid 
-401 Unauthorized: If basic auth or token is not provided
-404 Not Found: If the author you are trying to follow is invalid 
+* 200 OK: If the all requirements are fulfilled 
+* 400 Bad Request: If the either of the author IDs is invalid 
+* 401 Unauthorized: If basic auth or token is not provided
+* 404 Not Found: If the author you are trying to follow is invalid 
 
 ### Sample Response
 The following is a sample response from the endpoint:
@@ -274,7 +274,7 @@ The following is a sample response from the endpoint:
 ```
 
 **Response Status Code**
-200 OK: If the all requirements are fulfilled 
-400 Bad Request: If the either of the author IDs is invalid 
-401 Unauthorized: If basic auth or token is not provided
+* 200 OK: If the all requirements are fulfilled 
+* 400 Bad Request: If the either of the author IDs is invalid 
+* 401 Unauthorized: If basic auth or token is not provided
 
