@@ -75,9 +75,9 @@ JSON based on [Project Requirements](https://github.com/abramhindle/CMPUT404-pro
 | Payload | Required / optional | Description | Type | More |
 |:---:|---|---|---|---|
 | type | Required | Inbox message type | Chars (max 250) | Only accepts "post" for sending a Post, follows are sent to the /followers/ API |
-| title | Required | Post Title | Chars (max 100) | Must include every field in [Author](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org#author) |
+| title | Required | Post Title | Chars (max 100) |
 | origin | Required | Post origin URL | URL |
-| author | Required | Author JSON | JSON | 
+| author | Required | Author JSON | JSON | Must include every field in [Author](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org#author)
 | source | optional | Post source URL | URL |
 | description | optional | Description of the post | Chars (max 250) |
 | contentType | optional | Content type of the post | Chars (max 18) | **Accepted Type**:  text/markdown, text/plain, text/html, application/base64, image/png;base64, image/jpeg;base64|
