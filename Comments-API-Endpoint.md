@@ -95,5 +95,19 @@ Logged-in user can create a new comment for a post.
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
-Same as Sample Payload
+{
+    "type": "comment",
+    "id": "https://konnection-client.herokuapp.com/author/352b9cd6-32ae-4bf5-acd9-617a605d5059/posts/8ed765bb-26ee-4dab-822b-14b440d294ac/comments/68fc2be0-f2f9-4533-885c-30d7a29180e2",
+    "author": {
+        "id": "f57796cb5a0441fca3f1093620d327b2",
+        "url": "https://team6-project-socialdistrib.herokuapp.com/author/f57796cb5a0441fca3f1093620d327b2",
+        "host": "https://team6-project-socialdistrib.herokuapp.com/",
+        "type": "author",
+        "github": "www.google.ca",
+        "displayName": "RemoteC"
+    },
+    "comment": "I love this content!",
+    "contentType": "text/plain",
+    "published": "2021-04-07T02:27:55.418924Z"
+}
 ```
