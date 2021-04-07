@@ -7,7 +7,7 @@ Get a list of comments that belong to the logged-in user and the author of the p
 * NOTE: Authors can see all comments to their own posts.
 
 ### Endpoint Requirements
-1. Provide Token in the header for authentication purpose
+1. Basic Auth or token in the header for authentication purpose
 2. Logged in user must be approved by admin
 
 ### Request Header
@@ -17,6 +17,9 @@ Get a list of comments that belong to the logged-in user and the author of the p
 
 **Sample header**
 `--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Accepted Payload
+No body required
 
 ### Sample Params for Pagination 
 | Pramas | Required / optional | Description | Type | More |
@@ -54,7 +57,7 @@ The following is a sample response from the endpoint:
 Logged-in user can create a new comment for a post.
 
 ### Endpoint Requirements
-1. Provide Token in the header for authentication purpose
+1. Basic Auth or token in the header for authentication purpose
 2. Logged in user must be approved by admin
 
 ### Request Header
@@ -92,5 +95,5 @@ Logged-in user can create a new comment for a post.
 ### Sample Response
 The following is a sample response from the endpoint:
 ```
-[TO BE UPDATED]
+Same as Sample Payload
 ```
