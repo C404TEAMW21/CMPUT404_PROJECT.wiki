@@ -113,3 +113,51 @@ The following is a sample response from the endpoint:
     "published": "2021-04-07T02:27:55.418924Z"
 }
 ```
+
+## 3. Create a remote comment (Konnection Team Only)
+### Endpoints
+**POST**: `/api/author/<post_owner_id>/posts/<post_id>/create_remote_comments`
+
+### Accepted Payload
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| type | optional | value: "comment" | Text |
+| comment| Required | Comment | Text | 
+| comment_url | Required | Get this from the 'comment' field in the Post object | URL | 
+| contentType | Required | Content type for the comment | Chars (max 18) | **Accepted Type**:  text/markdown, text/plain
+| author | Required | Author making the comment | JSON | See below for example
+
+**Sample Payload**
+```
+  {
+      "type": "comment",
+      "author": {
+         "username": "username",
+         "type": "author",
+         "id": "b530d119-83f7-47e5-8c33-2defa1507832",   # will be automatically set to logged-in user's URL before sending
+         "host": "https://konnection-server.herokuapp.com/",
+         "displayName": "username",
+         "url": "https://konnection-server.herokuapp.com/author/b530d119-83f7-47e5-8c33-2defa1507832",
+         "github": ""
+       },
+      "comment": "This is a comment by username!",
+      "comment_url": "https://team6-project-socialdistrib.herokuapp.com/author/2bdec9ff7a234e439cae015a40a1ec60/posts/fa61cdf4a7a349ffa8f313e8bed42167/comments",
+       "contentType": "text/plain"
+   }
+```
+
+## 4. Getting a list of comments for a remote post (Konnection Team Only)
+### Endpoints
+**POST**: `/api/author/<post_owner_id>/posts/<post_id>/get_remote_comments`
+
+### Accepted Payload
+| Payload | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| comment_url | Required | Get this from the 'comment' field in the Post object | URL | 
+
+**Sample Payload**
+```
+  {
+      "comment_url": "https://team6-project-socialdistrib.herokuapp.com/author/2bdec9ff7a234e439cae015a40a1ec60/posts/fa61cdf4a7a349ffa8f313e8bed42167/comments",
+   }
+```
