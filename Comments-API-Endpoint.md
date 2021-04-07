@@ -6,7 +6,7 @@
 Get a list of comments that belong to the logged-in user and the author of the post.
 * NOTE: 
   * Authors can see all comments to their own posts.
-  * For friend post, a logged-in friend can only see post owner's and their own comments if they made any
+  * For a friend post, a logged-in friend can only see post owner's and their own comments if they made any
 
 ### Endpoint Requirements
 1. Basic Auth or token in the header for authentication purpose
