@@ -45,5 +45,5 @@ API endpoints used to handle followers on the Konnection site.
 ## Likes API
 1. [[Likes for a post| Likes API Documentation#1-list-likes-for-a-post]] **(GET)**: `/api/author/{author_id}/posts/{post_id}/likes/`<br>
 2. [[Likes for a comment| Likes API Documentation#2-list-likes-for-a-comment]] **(GET)**: `/api/author/{author_id}/posts/{post_id}/comments/{comment_id}/likes/`<br>
-3. [[liked by an author| Likes API Documentation#3-list-liked-for-an-author]] **(GET)**: `/api/author/{author_id}/liked/`<br>
+3. [[Liked by an author| Likes API Documentation#3-list-liked-for-an-author]] **(GET)**: `/api/author/{author_id}/liked/`<br>
 4. [[Send a like (under inbox)| Inbox API Documentation#3-send-a-like]] **(POST)**: `/api/author/{author_id}/inbox/`<br>
