@@ -2,6 +2,13 @@ API used to list likes/liked for a post, a comment, or an author.
 
 **Note:** To create a like, use the inbox endpoint!
 
+## All endpoints below are paginated (default page size 20)
+### Sample Params for Pagination 
+| Pramas | Required / optional | Description | Type | More |
+|:---:|---|---|---|---|
+| page | optional | Page number | Param | **Default**: 1
+| size | optional | Number of items in a page | Param | **Default**: 20
+
 ## 1. List likes for a post
 ### Endpoints
 **GET**: `/api/author/{author_id}/posts/{post_id}/likes`
@@ -101,3 +108,50 @@ The following is a sample response from the endpoint:
     ]
 }
 ```
+
+## 4. Konnection Team Only:
+### Endpoints
+**POST**: `/api/<remote_author_id>/posts/<remote_post_id>/likes/`
+ * Sample Body:
+    ```
+     {
+         "post_url": "https://team6-project-socialdistrib.herokuapp.com/author/2bdec9ff7a234e439cae015a40a1ec60/post/fa61cdf4a7a349ffa8f313e8bed42167/"
+      }
+    ```
+ * Sample Response:
+     ```
+      {
+        "type": "likes",
+        "items": [{like1}, {like2}]
+      }
+     ```
+
+**POST** <remote_author_id>/posts/<remote_post_id>/comments/<comment_id>/likes/
+  * Sample Body
+    ```
+     {
+         "comment_url": "https://team6-project-socialdistrib.herokuapp.com/author/2bdec9ff7a234e439cae015a40a1ec60/post/fa61cdf4a7a349ffa8f313e8bed42167/comments/e6f95fb1347b4a808c726c4ba99c8f5d/likes"
+      }
+    ```
+   * Sample Response:
+     ```
+      {
+        "type": "likes",
+        "items": [{like1}, {like2}]
+      }
+     ```
+
+**POST** <remote_author_id>/liked/
+   * Sample body
+     ```
+      { 
+        "host_url": "https://team6-project-socialdistrib.herokuapp.com/author/2bdec9ff7a234e439cae015a40a1ec60"
+       }
+     ```
+   * Sample Response:
+     ```
+      {
+        "type": "liked",
+        "items": [{liked1}, {liked2}]
+      }
+     ```
