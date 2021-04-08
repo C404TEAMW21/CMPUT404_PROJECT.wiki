@@ -60,7 +60,9 @@ The following is a sample response from the endpoint:
 ]
 ```
 
-
+**Response Status Code**
+* 200 OK: Returns list of author's posts
+* 401 Unauthorized: Author not logged in
 
 
 ## 2. Creating a new post
@@ -134,6 +136,10 @@ The following is a sample response from the endpoint:
 }
 ```
 
+**Response Status Code**
+* 200 OK: Returns post object
+* 401 Unauthorized: Author not logged in
+* 403 Forbidden: Author attempting to create a post in another author's name
 
 ## 3. Getting a specific public post of an author
 
@@ -184,6 +190,11 @@ The following is a sample response from the endpoint:
     "categories": []
 }
 ```
+
+**Response Status Code**
+* 200 OK: Returns post object
+* 401 Unauthorized: Author not logged in
+* 404 Not Found: Post object DNE / User is not a friend, thus cannot view the friend post
 
 ## 4.Updating a post
 
@@ -259,6 +270,12 @@ The following is a sample response from the endpoint:
 }
 ```
 
+**Response Status Code**
+* 200 OK: Returns post object
+* 400 Bad Request: Invalid body
+* 401 Unauthorized: Author not logged in
+* 403 Forbidden: Not the Author, thus cannot modify the post
+* 404 Not Found: Post object DNE
 
 ## 5.Removing a post 
 
@@ -282,6 +299,11 @@ Author can remove a post that belongs to them.
 ### Sample Response
 No Response. Upon success returns 204 No Content
 
+**Response Status Code**
+* 204 No Content: Successful deletion
+* 401 Unauthorized: Author not logged in
+* 403 Forbidden: Not the Author, thus cannot delete the post
+* 404 Not Found: Post object DNE
 
 ## 6.Create a Post with a Specific ID
 
@@ -345,4 +367,9 @@ The following is a sample response from the endpoint:
 }
 ```
 
-
+**Response Status Code**
+* 200 OK: Post is updated
+* 201 Created: Post is created
+* 400 Bad Request: Invalid body
+* 401 Unauthorized: Author not logged in
+* 403 Forbidden: Not the Author, thus cannot modify the post
