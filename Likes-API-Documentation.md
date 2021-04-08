@@ -115,7 +115,7 @@ The following is a sample response from the endpoint:
 ### Response Codes
 * `200 OK` List of liked
 
-## 4. Getting Likes and Liked from Remote Servers:
+## 4. Getting Likes and Liked from Remote Servers
 ### Endpoints
 **POST**: `/api/author/<remote_author_id>/posts/<remote_post_id>/likes/`
  * Sample Body:
