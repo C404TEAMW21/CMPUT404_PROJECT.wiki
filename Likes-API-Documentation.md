@@ -117,7 +117,7 @@ The following is a sample response from the endpoint:
 
 ## 4. Getting Likes and Liked from Remote Servers:
 ### Endpoints
-**POST**: `/api/<remote_author_id>/posts/<remote_post_id>/likes/`
+**POST**: `/api/author/<remote_author_id>/posts/<remote_post_id>/likes/`
  * Sample Body:
     ```
      {
@@ -132,7 +132,7 @@ The following is a sample response from the endpoint:
       }
      ```
 
-**POST** <remote_author_id>/posts/<remote_post_id>/comments/<comment_id>/likes/
+**POST** `/api/author/<remote_author_id>/posts/<remote_post_id>/comments/<remote_comment_id>/likes/`
   * Sample Body
     ```
      {
@@ -147,7 +147,7 @@ The following is a sample response from the endpoint:
       }
      ```
 
-**POST** <remote_author_id>/liked/
+**POST** `/api/author/<remote_author_id>/liked/`
    * Sample body
      ```
       { 
