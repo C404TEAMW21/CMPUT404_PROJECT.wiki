@@ -30,3 +30,9 @@ The following is a sample response from the endpoint:
 ```
 "data": "Shared Post c49d6666-8172-4e24-b011-9e1eb4789ea9 with Author ab808470-698d-41c3-8c15-d139ff6f1527 on konnection-server.herokuapp.com."
 ```
+
+**Response Status Code**
+* 200 OK: Post is shared
+* 400 Bad Request: Missing required field in the request body
+* 401 Unauthorized: User not logged in
+* 404 Not Found: Inbox or Post not found
