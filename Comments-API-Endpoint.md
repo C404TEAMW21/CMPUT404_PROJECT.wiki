@@ -52,6 +52,11 @@ The following is a sample response from the endpoint:
 ]
 ```
 
+**Response Status Code**
+* 200 OK: List of comments for a post
+* 401 Unauthorized: User not logged in
+* 404 Not Found: Author, Post and/or Comment DNE
+
 ## 2. Create a comment
 ### Endpoints
 **POST**: `/api/author/{author_id}/posts/{post_id}/comments`
@@ -114,6 +119,13 @@ The following is a sample response from the endpoint:
 }
 ```
 
+**Response Status Code**
+* 201 Created: Created comment
+* 400 Bad Request: Missing required fields in the body
+* 401 Unauthorized: User not logged in
+* 403 Bad Request: Cannot comment on friend post because the user is not a friend
+* 404 Not Found: Author, Post and/or Comment DNE
+
 ## 3. Create a remote comment (Konnection Team Only)
 ### Endpoints
 **POST**: `/api/author/<post_owner_id>/posts/<post_id>/create_remote_comments`
@@ -161,3 +173,6 @@ The following is a sample response from the endpoint:
       "comment_url": "https://team6-project-socialdistrib.herokuapp.com/author/2bdec9ff7a234e439cae015a40a1ec60/posts/fa61cdf4a7a349ffa8f313e8bed42167/comments",
    }
 ```
+
+**Response Status Code**
+* Depends on the remote server
