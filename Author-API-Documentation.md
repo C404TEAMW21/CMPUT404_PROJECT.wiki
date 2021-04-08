@@ -42,7 +42,7 @@ The following is a sample response from the endpoint:
     "github": "https://blob.github.com"
 }
 ```
-### Response Codes
+**Response Status Code**
 * `200 OK` Returns author object
 * `401 Unauthorized` User not logged in
 * `400 Bad Request` Not a valid user ID
@@ -81,7 +81,7 @@ The following is a sample response from the endpoint:
 }
 ```
 
-### Response Codes
+**Response Status Code**
 * `200 OK` Returns author object
 * `401 Unauthorized` User not logged in
 
@@ -107,7 +107,7 @@ The following is a sample response from the endpoint:
 {}
 ```
 
-### Response Codes
+**Response Status Code**
 * `201 Created` User is successfully created
 
 ## 4.Authenticate an Author
@@ -136,7 +136,7 @@ The following is a sample response from the endpoint:
     "token":"dsfjosjfjsdlfnksanfk-noawenfon",
 }
 ```
-### Response Codes
+**Response Status Code**
 * `200 OK` Returns a token object
 
 
@@ -178,7 +178,7 @@ The following is a sample response from the endpoint:
         "github": ""
 }
 ```
-### Response Codes
+**Response Status Code**
 * `200 OK` Returns author object
 * `401 Unauthorized` Does not have permission to edit this profile
 
@@ -218,6 +218,6 @@ The following is a sample response from the endpoint:
     ...
 ]
 ```
-### Response Codes
+**Response Status Code**
 * `200 OK` Returns a list of authors
 
