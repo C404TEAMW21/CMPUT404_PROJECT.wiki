@@ -38,6 +38,8 @@ The following is a sample response from the endpoint:
     ]
 }
 ```
+### Response Codes
+* `200 OK` List of likes
 
 ## 2. List likes for a comment
 ### Endpoints
@@ -68,6 +70,8 @@ The following is a sample response from the endpoint:
     ]
 }
 ```
+### Response Codes
+* `200 OK` List of likes
 
 ## 3. List liked for an author
 ### Endpoints
@@ -108,6 +112,8 @@ The following is a sample response from the endpoint:
     ]
 }
 ```
+### Response Codes
+* `200 OK` List of liked
 
 ## 4. Getting Likes and Liked from Remote Servers:
 ### Endpoints
@@ -155,3 +161,5 @@ The following is a sample response from the endpoint:
         "items": [{liked1}, {liked2}]
       }
      ```
+### Response Codes
+* Depends on the remote server
