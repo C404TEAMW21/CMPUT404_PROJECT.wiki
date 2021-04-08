@@ -109,7 +109,7 @@ The following is a sample response from the endpoint:
 }
 ```
 
-## 4. Konnection Team Only:
+## 4. Getting Likes and Liked from Remote Servers:
 ### Endpoints
 **POST**: `/api/<remote_author_id>/posts/<remote_post_id>/likes/`
  * Sample Body:
