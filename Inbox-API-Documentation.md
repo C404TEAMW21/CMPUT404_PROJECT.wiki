@@ -51,6 +51,13 @@ The following is a sample response from the endpoint:
 }
 ```
 
+**Response Status Code**
+* 200 OK: Retrieved inbox object
+* 401 Unauthorized: User not logged in
+* 403 Forbidden: Cannot get another user's inbox
+* 404 Not Found: Cannot find inbox object
+
+
 ## 2. Send a Post
 
 ### Endpoints
@@ -126,6 +133,12 @@ The following is a sample response from the endpoint:
 }
 ```
 
+**Response Status Code**
+* 200 OK: Post is sent to the author
+* 400 Bad Request: Invalid type in the request body
+* 401 Unauthorized: User not logged in
+* 404 Not Found: Cannot find inbox object
+
 ## 3. Send a like
 **POST**: `/api/author/{author_id}/inbox/`
 
@@ -160,6 +173,12 @@ The following is a sample response from the endpoint:
 }
 ```
 
+**Response Status Code**
+* 200 OK: Like is sent or has already been sent to the author
+* 400 Bad Request: Invalid type in the request body
+* 401 Unauthorized: User not logged in
+* 404 Not Found: Cannot find inbox object
+
 ## 4. Empties the Inbox 
 
 ### Endpoints
@@ -186,5 +205,11 @@ The following is a sample response from the endpoint:
     "data": "Deleted 2 messages."
 }
 ```
+
+**Response Status Code**
+* 200 OK: Cleared inbox
+* 401 Unauthorized: User not logged in
+* 403 Forbidden: Cannot clear another user's inbox
+* 404 Not Found: Cannot find inbox object
 
 
