@@ -28,10 +28,10 @@ API endpoints used to handle followers on the Konnection site.
 6. [[Create a post with that post_id| Post API Documentation#6create-a-post-with-a-specific-id]] **(PUT)**: `/api/author/{author_id}/posts/{post_id}`<br>
 
 ## Inbox API
-1. [[Get a list of posts sent to an author | Inbox API Documentation#1-get-a-list-of-posts-sent-to-an-author]] **(GET)**: `/api/author/{author_id}/inbox`<br>
-2. [[Send a post | Inbox API Documentation#2-send-a-post]] **(POST)**: `/api/author/{author_id}/inbox`<br>
-3. [[Send a like | Inbox API Documentation#3-send-a-like]] **(POST)**: `/api/author/{author_id}/inbox`<br>
-4. [[Empties the Inbox | Inbox API Documentation#4-empties-the-inbox]] **(DELETE)**: `/api/author/{author_id}/inbox`<br>
+1. [[Get a list of posts sent to an author | Inbox API Documentation#1-get-a-list-of-posts-sent-to-an-author]] **(GET)**: `/api/author/{author_id}/inbox/`<br>
+2. [[Send a post | Inbox API Documentation#2-send-a-post]] **(POST)**: `/api/author/{author_id}/inbox/`<br>
+3. [[Send a like | Inbox API Documentation#3-send-a-like]] **(POST)**: `/api/author/{author_id}/inbox/`<br>
+4. [[Empties the Inbox | Inbox API Documentation#4-empties-the-inbox]] **(DELETE)**: `/api/author/{author_id}/inbox/`<br>
 
 ## Share API 
 1. [[Share a Post to your friends | Share API Documentation#1sharing-a-post-to-your-friends.]] **(POST)**: `/api/author/{id}/posts/{post_id}/share/`<br>
