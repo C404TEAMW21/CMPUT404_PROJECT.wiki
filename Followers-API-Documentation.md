@@ -154,7 +154,7 @@ The following is a sample response from the endpoint:
 
 ## 3.B follow A
 ### Endpoints
-**PUT**: `/api/author/{authorA_id}/followers/{authorB_id}`
+**PUT**: `/api/author/{authorA_id}/followers/{authorB_id}/`
 
 Author B follows A and author B will be the follower of author A. This endpoint is equivalent to sending friend request and the response object will be added to the inbox.
 
