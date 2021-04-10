@@ -16,7 +16,7 @@ API endpoints used to handle followers on the Konnection site.
 
 1. [[Get an author Follower list | Followers API Documentation#1author-followers-list]] **(GET)**: `/api/author/{author_id}/followers`<br>
 2. [[Check if B follow A | Followers API Documentation#2checking-if-b-follow-a]] **(GET)**: `/api/author/{authorA_id}/followers/{authorB_id}`<br>
-3. [[B follow A | Followers API Documentation#3b-follow-a]] **(PUT)**: `/api/author/{authorA_id}/followers/{authorB_id}`<br>
+3. [[B follow A | Followers API Documentation#3b-follow-a]] **(PUT)**: `/api/author/{authorA_id}/followers/{authorB_id}/`<br>
 4. [[B unfollow A | Followers API Documentation#4b-unfollow-a]] **(DELETE)**: `/api/author/{authorA_id}/followers/{authorB_id}`<br>
 
 ## Post API
