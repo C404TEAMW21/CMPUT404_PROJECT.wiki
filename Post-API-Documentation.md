@@ -199,7 +199,7 @@ The following is a sample response from the endpoint:
 ## 4.Updating a post
 
 ### Endpoints
-**POST**: `/api/author/{author_id}/posts/{post_id}`
+**POST**: `/api/author/{author_id}/posts/{post_id}/`
 
 Author can update a specific post.
 
@@ -308,7 +308,7 @@ No Response. Upon success returns 204 No Content
 ## 6.Create a Post with a Specific ID
 
 ### Endpoints
-**PUT**: `/api/author/{author_id}/posts/{post_id}`
+**PUT**: `/api/author/{author_id}/posts/{post_id}/`
 
 Author can create a post with a specific ID.
 
