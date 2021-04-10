@@ -59,7 +59,7 @@ The following is a sample response from the endpoint:
 
 ## 2. Create a comment
 ### Endpoints
-**POST**: `/api/author/{author_id}/posts/{post_id}/comments`
+**POST**: `/api/author/{author_id}/posts/{post_id}/comments/`
 
 Logged-in user can create a new comment for a post.
 
@@ -128,7 +128,7 @@ The following is a sample response from the endpoint:
 
 ## 3. Create a remote comment (Konnection Team Only)
 ### Endpoints
-**POST**: `/api/author/<post_owner_id>/posts/<post_id>/create_remote_comments`
+**POST**: `/api/author/<post_owner_id>/posts/<post_id>/create_remote_comments/`
 
 ### Accepted Payload
 | Payload | Required / optional | Description | Type | More |
@@ -160,7 +160,7 @@ The following is a sample response from the endpoint:
 
 ## 4. Getting a list of comments for a remote post (Konnection Team Only)
 ### Endpoints
-**POST**: `/api/author/<post_owner_id>/posts/<post_id>/get_remote_comments`
+**POST**: `/api/author/<post_owner_id>/posts/<post_id>/get_remote_comments/`
 
 ### Accepted Payload
 | Payload | Required / optional | Description | Type | More |
