@@ -25,7 +25,7 @@ API endpoints used to handle followers on the Konnection site.
 3. [[Getting a specific public post of an author| Post API Documentation#3-getting-a-specific-public-post-of-an-author]] **(GET)**: `/api/author/{author_id}/posts/{post_id}`<br>
 4. [[Updating a post| Post API Documentation#4updating-a-post]] **(POST)**: `/api/author/{author_id}/posts/{post_id}/`<br>
 5. [[Removing a post| Post API Documentation#5removing-a-post]] **(DELETE)**: `/api/author/{author_id}/posts/{post_id}`<br>
-6. [[Create a post with that post_id| Post API Documentation#6create-a-post-with-a-specific-id]] **(PUT)**: `/api/author/{author_id}/posts/{post_id}`<br>
+6. [[Create a post with that post_id| Post API Documentation#6create-a-post-with-a-specific-id]] **(PUT)**: `/api/author/{author_id}/posts/{post_id}/`<br>
 
 ## Inbox API
 1. [[Get a list of posts sent to an author | Inbox API Documentation#1-get-a-list-of-posts-sent-to-an-author]] **(GET)**: `/api/author/{author_id}/inbox/`<br>
