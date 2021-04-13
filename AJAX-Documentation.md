@@ -22,3 +22,11 @@ From top to bottom in the file,
 - [Get likes for post](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/main/client/src/ApiUtils.js#L477)
 - [Get likes for comment](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/main/client/src/ApiUtils.js#L519)
 
+
+In MyFeed.js,
+- [Get all my posts](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/main/client/src/components/Feeds/MyFeedPage.js#L23)
+- [Get Inbox items](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/main/client/src/components/Feeds/MyFeedPage.js#L41)
+- [Delete post](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/main/client/src/components/Feeds/MyFeedPage.js#L78)
+- [Fetch GitHub activity](https://github.com/C404TEAMW21/CMPUT404_PROJECT/blob/main/client/src/components/Feeds/MyFeedPage.js#L100)
+
+
