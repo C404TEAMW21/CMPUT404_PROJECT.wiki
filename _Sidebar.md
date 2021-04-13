@@ -1,5 +1,6 @@
 * [About](About)
 * [API Documentation](API-Documentation)
+* [AJAX Documentation](AJAX-Documentation)
 * [Wireframes](Wireframes)
 * [Deployment Strategy](Deployment-Strategy)
 * [User Stories](User-Stories)
