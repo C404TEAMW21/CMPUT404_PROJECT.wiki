@@ -9,7 +9,8 @@ API endpoints used to handle authors account and authors' profile on the Konnect
 3. [[Create an account | Author API Documentation#3create-an-author]] **(POST)**:`/api/author/create/` <br>
 4. [[Authenticate an author | Author API Documentation#4authenticate-an-author]] **(POST)**: `/api/author/auth/`<br>
 5. [[Update logged in author profile | Author API Documentation#5update-an-author-profile]] **(PUT)**: `/api/author/{id}/`<br>
-6. [[Get all authors | Author API Documentation#6get-all-authors]] **(GET)**: `/api/authors/`<br>
+6. [[Get all local authors | Author API Documentation#6get-all-authors]] **(GET)**: `/api/authors/`<br>
+7. [[Get all local and remote authors | Author API Documentation#7get-all-authors-local-and-remote]] **(GET)**: `/api/all-authors/`<br>
 
 ## Follower API
 API endpoints used to handle followers on the Konnection site.
