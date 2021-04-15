@@ -182,12 +182,12 @@ The following is a sample response from the endpoint:
 * `200 OK` Returns author object
 * `401 Unauthorized` Does not have permission to edit this profile
 
-## 6.Get all authors
+## 6.Get all local authors
 
 ### Endpoints
 **GET**: `/api/authors/`
 
-To get a list of all authors, excluding **superuser** and **not admin approved author**. 
+To get a list of all local authors, excluding **superuser** and **not admin approved author**. 
 
 ### Endpoint Requirements
 1. Provide Token in the header for authentication purposes. 
@@ -219,5 +219,57 @@ The following is a sample response from the endpoint:
 ]
 ```
 **Response Status Code**
-* `200 OK` Returns a list of authors
+* `200 OK` Returns a list of local authors
 
+## 7.Get all authors (local and remote)
+
+### Endpoints
+**GET**: `/api/all-authors/`
+
+To get a list of all local and remote authors, excluding **superuser** and **not admin approved author**. 
+
+### Endpoint Requirements
+1. Provide Token in the header for authentication purposes. 
+2. Logged in user must be approved by admin
+
+
+### Request Header
+| Request Header | Required / optional | Description | Type |
+|:---:|---|---|---|
+| Authorization | required | Authentication Token | String |
+
+**Sample header**
+`--header "Authorization: Token 7ccf51cf9b2b518d789bdeaf5de1db0e530e1ab5"`
+
+### Sample Response
+The following is a sample response from the endpoint:
+```
+{
+    "errors": {
+        "https://wrong-credentials.com/api/authors/": {
+            "detail": "Invalid username/password."
+        }
+    },
+    "authors": [
+        {
+            "username": "abc001",
+            "type": "author",
+            "id": "xxx",
+            "host": "xxx",
+            "displayName": "",
+            "URL": "",
+            "github": ""
+        },
+        {
+            "type": "author",
+            "id": "https://team6-project-socialdistrib.herokuapp.com/author/84f4ec29d64d488794550052024024b1",
+            "host": "https://team6-project-socialdistrib.herokuapp.com/",
+            "displayName": "remote",
+            "url": "https://team6-project-socialdistrib.herokuapp.com/author/84f4ec29d64d488794550052024024b1",
+            "github": "www.github.com/remote"
+        }
+    ]
+}
+```
+**Response Status Code**
+* `200 OK` Returns a list of local and remote authors
