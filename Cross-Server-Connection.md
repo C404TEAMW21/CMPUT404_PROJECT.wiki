@@ -22,6 +22,34 @@ Since most of the endpoint endpoints are safeguarded with basic auth and admin a
 
 ## Meeting Minutes
 <details>
+<summary>April 12, 2021 - Monday (Team 6)</summary>
+
+- **Location&Time**: Google Hangout call 3:00 PM - 5:00 PM
+
+- **Attendance**: Ian, Kean, Hailan, Monica, Amy, Fraser, Tim, Ryan, Jawad, Mustafa
+
+
+### Summary
+- Final synchronization for remote server functionality
+
+- Discussion on demo strategy, what is required from each team  
+
+</details>
+
+<details>
+<summary>April 11, 2021 - Sunday (Team 6)</summary>
+
+- **Location&Time**: Google Hangout call 6:00 PM - 8:00 PM
+
+- **Attendance**: Ian, Kean, Hailan, Monica, Amy, Fraser, Tim, Ryan
+
+
+### Summary
+- Initial testing for Sprint 3 remote server functionality, mainly remote Like and Comment
+
+</details>
+
+<details>
 <summary>March 27, 2021 - Saturday (Team 2 & 8)</summary>
 
 - **Location&Time**: Google Hangout call 1:00 PM - 2:30 PM
@@ -175,4 +203,3 @@ GET /api/authors/
 ***
 
 </details>
-
