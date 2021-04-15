@@ -178,6 +178,7 @@ The following is a sample response from the endpoint:
 * 400 Bad Request: Invalid type in the request body
 * 401 Unauthorized: User not logged in
 * 404 Not Found: Cannot find inbox object
+* 409 Conflict: Like has already been sent
 
 ## 4. Empties the Inbox 
 
