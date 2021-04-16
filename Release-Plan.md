@@ -61,7 +61,7 @@ Complete more 90% of the user stories
 
 ### Requirements to Complete
 - [x] Address feedback from TA
-- [x] Complete 50% of the user stories  
+- [x] Complete 90% of the user stories (41/43 user stories are completed) 
 - [x] Connect with team 6 
 - [x] Update all API documentation 
 - [x] Update project documentation
