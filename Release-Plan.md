@@ -6,7 +6,7 @@
 |Monica Bui|Full stack|
 |Hailan Xu|Backend|
 |Ian Seng|Backend|
-|Kean Weng Yup|Backend|
+|Kean Weng Yap|Backend|
 
 ## Overview
 The strategy is to implement the core and riskier functionalities of the application first, such as creating author, post and sharing.
@@ -48,6 +48,26 @@ Complete 50% of the peer-to-peer remote server related user stories
 - [x] Update existing feature to support cross server connection 
 - [x] Update project documentation
 - [x] Update Project description and overview
+- [x] Update existing testing and create more testing for cross sever
+##
+</details>
+
+## Sprint 3
+<details>
+<summary>Release Plan</summary>
+
+### Milestone 
+Complete more 90% of the user stories 
+
+### Requirements to Complete
+- [x] Address feedback from TA
+- [x] Complete 50% of the user stories  
+- [x] Connect with team 6 
+- [x] Update all API documentation 
+- [x] Update project documentation
+- [x] Update Project description and overview
+- [x] Code clean up
+- [x] Update existing feature to support cross server connection 
 - [x] Update existing testing and create more testing for cross sever
 ##
 </details>
